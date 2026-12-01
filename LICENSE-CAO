@@ -1,0 +1,34 @@
+Licence de la CAO, des fichiers de fabrication, des images et des tableaux
+==========================================================================
+
+Copyright (c) 2026 Matthias Vandewalle
+
+Ces fichiers sont mis à disposition selon les termes de la licence
+Creative Commons Attribution 4.0 International (CC BY 4.0) :
+
+  - modele/        (modèles NØDE CAD .nodecad et export STEP)
+  - fabrication/   (fichiers STL et guide d'impression)
+  - nomenclature/  (tableaux Excel)
+  - docs/          (vues, animation GIF et MP4)
+  - les fichiers joints à la Release (export URDF et ses maillages, archive des STL)
+
+Vous pouvez les partager, les copier, les modifier et les utiliser, y compris
+dans un but commercial, à condition de :
+
+  - créditer l'auteur : « Matthias Vandewalle, bras robot à changeur d'outil
+    (projet BUT GMP Alençon) » ;
+  - donner un lien vers la licence ;
+  - indiquer si des modifications ont été faites.
+
+Résumé de la licence (en français) :
+https://creativecommons.org/licenses/by/4.0/deed.fr
+
+Texte juridique complet :
+https://creativecommons.org/licenses/by/4.0/legalcode.fr
+
+Les scripts du dossier cao/ (code Python et shell, et les lots de commandes
+qu'ils produisent) sont sous licence MIT : voir le fichier LICENSE.
+
+Ce projet reprend des idées du bras libre SO-ARM102 de Robonine
+(https://github.com/roboninecom/SO-ARM102, licence CC BY 4.0).
+Aucun de ses fichiers n'est copié ici.
