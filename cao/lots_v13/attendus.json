@@ -1,0 +1,192 @@
+[
+ {
+  "lot": "01_embase",
+  "fichier": "01_embase.json",
+  "commandes": 71,
+  "corps": 13,
+  "volume_total": 8022178.625,
+  "bbox": {
+   "min": [
+    -470.0,
+    -480.0,
+    -14.0
+   ],
+   "max": [
+    400.0,
+    410.0,
+    66.0
+   ]
+  }
+ },
+ {
+  "lot": "02_tourelle",
+  "fichier": "02_tourelle.json",
+  "commandes": 90,
+  "corps": 25,
+  "volume_total": 8382345.224,
+  "bbox": {
+   "min": [
+    -470.0,
+    -480.0,
+    -14.0
+   ],
+   "max": [
+    400.0,
+    410.0,
+    234.12
+   ]
+  }
+ },
+ {
+  "lot": "03_bras",
+  "fichier": "03_bras.json",
+  "commandes": 74,
+  "corps": 35,
+  "volume_total": 8683373.024,
+  "bbox": {
+   "min": [
+    -470.0,
+    -480.0,
+    -14.0
+   ],
+   "max": [
+    400.0,
+    410.0,
+    398.928
+   ]
+  }
+ },
+ {
+  "lot": "04_avant_bras",
+  "fichier": "04_avant_bras.json",
+  "commandes": 40,
+  "corps": 40,
+  "volume_total": 8902803.402,
+  "bbox": {
+   "min": [
+    -470.0,
+    -480.0,
+    -14.0
+   ],
+   "max": [
+    400.0,
+    410.0,
+    398.928
+   ]
+  }
+ },
+ {
+  "lot": "05_poignet",
+  "fichier": "05_poignet.json",
+  "commandes": 139,
+  "corps": 55,
+  "volume_total": 9241991.278,
+  "bbox": {
+   "min": [
+    -470.0,
+    -480.0,
+    -14.0
+   ],
+   "max": [
+    400.0,
+    410.0,
+    406.002
+   ]
+  }
+ },
+ {
+  "lot": "06_outil1",
+  "fichier": "06_outil1.json",
+  "commandes": 112,
+  "corps": 70,
+  "volume_total": 9510379.024,
+  "bbox": {
+   "min": [
+    -470.0,
+    -480.0,
+    -14.0
+   ],
+   "max": [
+    400.0,
+    410.0,
+    406.002
+   ]
+  }
+ },
+ {
+  "lot": "07_outil2",
+  "fichier": "07_outil2.json",
+  "commandes": 125,
+  "corps": 85,
+  "volume_total": 9781614.769,
+  "bbox": {
+   "min": [
+    -470.0,
+    -480.0,
+    -14.0
+   ],
+   "max": [
+    400.0,
+    410.0,
+    406.002
+   ]
+  }
+ },
+ {
+  "lot": "08_outil3",
+  "fichier": "08_outil3.json",
+  "commandes": 61,
+  "corps": 93,
+  "volume_total": 9990902.537,
+  "bbox": {
+   "min": [
+    -470.0,
+    -480.0,
+    -14.0
+   ],
+   "max": [
+    400.0,
+    410.0,
+    406.002
+   ]
+  }
+ },
+ {
+  "lot": "09_maitre",
+  "fichier": "09_maitre.json",
+  "commandes": 73,
+  "corps": 108,
+  "volume_total": 10856540.351,
+  "bbox": {
+   "min": [
+    -470.0,
+    -480.0,
+    -14.0
+   ],
+   "max": [
+    400.0,
+    410.0,
+    406.002
+   ]
+  }
+ },
+ {
+  "lot": "10_cellule",
+  "fichier": "10_cellule.json",
+  "commandes": 330,
+  "corps": 169,
+  "volume_total": 12098785.827,
+  "bbox": {
+   "min": [
+    -470.0,
+    -480.0,
+    -14.0
+   ],
+   "max": [
+    400.0,
+    410.0,
+    406.002
+   ]
+  }
+ }
+]

@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Sauvegardes
+*.bak
+
+# Sorties des scripts de cao/ (reconstruites à la demande)
+cao/build_v13/
+cao/anim_v13/
+cao/anim_tmp/
+cao/vues_v13/
+cao/lots_v3/
+
+# Export URDF : trop lourd pour le dépôt, publié dans la Release
+simulation/
