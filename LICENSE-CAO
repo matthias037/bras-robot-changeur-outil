@@ -30,5 +30,6 @@ Les scripts du dossier cao/ (code Python et shell, et les lots de commandes
 qu'ils produisent) sont sous licence MIT : voir le fichier LICENSE.
 
 Ce projet reprend des idées du bras libre SO-ARM102 de Robonine
-(https://github.com/roboninecom/SO-ARM102, licence CC BY 4.0).
+(https://github.com/roboninecom/SO-ARM102 ; plans sous licence CERN-OHL-P 2.0,
+documentation sous CC BY 4.0).
 Aucun de ses fichiers n'est copié ici.

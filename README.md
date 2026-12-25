@@ -79,7 +79,12 @@ Les couleurs sont celles du dessin. En vrai, toutes les pièces s'impriment en P
 | [`docs/images/`](docs/images/) | Les 10 vues ci-dessus et l'animation (GIF et MP4). |
 | [`cao/`](cao/) | Les scripts de génération (voir [plus bas](#régénérer-la-cao-avec-les-scripts)). |
 
-**Ouvrir les fichiers.** Les `.nodecad` s'ouvrent dans **NØDE CAD 0.61 ou plus récent** : dans le navigateur, sans rien installer, sur [node-os.fr/cad/app](https://node-os.fr/cad/app), ou avec l'application ([node-os.fr/cad](https://node-os.fr/cad), compte gratuit ; [code source](https://github.com/matthias037/node-cad)). Le fichier STEP s'ouvre dans FreeCAD, SolidWorks, Fusion, Creo, etc.
+**Ouvrir les fichiers**
+
+- **Pour regarder vite : le fichier STEP.** Il s'ouvre dans FreeCAD, SolidWorks, Fusion, Creo, etc.
+- **Avec l'historique de construction : les `.nodecad`**, dans **NØDE CAD 0.61 ou plus récent**. À l'ouverture, le logiciel recalcule les 2 813 opérations du modèle :
+  - dans le navigateur, sans compte ni installation ([node-os.fr/cad/app](https://node-os.fr/cad/app)) : environ une demi-heure, en gardant l'onglet au premier plan ;
+  - avec l'application compilée depuis son [code source](https://github.com/matthias037/node-cad) : environ une minute sur un Mac récent. Il n'y a pas encore d'installateur pour cette version.
 
 ## L'histoire des versions
 
@@ -350,7 +355,7 @@ Tout a été contrôlé **sur ordinateur**. Les scripts de ce dépôt refont les
 
 ## Les essais à mener
 
-Protocole repris de celui publié pour le SO-ARM102.
+Les essais de rigidité, de jeu, de répétabilité, d'échauffement et de courant reprennent [ceux publiés pour le SO-ARM102](https://github.com/roboninecom/SO-ARM102/blob/main/docs/specifications.md), adaptés à ce bras. Les autres lui sont propres.
 
 | Essai | Méthode | Ce qu'on attend |
 |---|---|---|
@@ -444,9 +449,9 @@ La Release du 1er décembre reste en ligne pour l'historique. **Ne plus imprimer
 
 ## Crédits
 
-- **SO-ARM102**, bras robot libre de **Robonine** : [github.com/roboninecom/SO-ARM102](https://github.com/roboninecom/SO-ARM102), sous licence **CC BY 4.0**.
+- **SO-ARM102**, bras robot libre de **Robonine** : [github.com/roboninecom/SO-ARM102](https://github.com/roboninecom/SO-ARM102), plans sous licence **CERN-OHL-P 2.0**, documentation sous **CC BY 4.0**.
   - La V1.3 en reprend **des idées** : la tourelle sur un grand roulement, la pince parallèle guidée sur deux tiges, les pièces porteuses renforcées, les dentures imprimées pleines, le bras maître freiné, le dossier de fabrication.
-  - Elle reprend aussi **le protocole d'essais** et le point de départ des réglages d'impression.
+  - Elle reprend aussi **une partie du protocole d'essais** et le point de départ des réglages d'impression.
   - **Aucun fichier du SO-ARM102 n'est copié ici.** Toutes les pièces de ce dépôt ont été dessinées pour ce projet.
 - Le gabarit du robot s'inspire des proportions d'un robot industriel FANUC LR Mate 200iD, réduites à environ 0,55. Aucune donnée du constructeur n'est utilisée.
 - **NØDE CAD** a servi à construire, assembler, animer et vérifier le modèle. **FreeCAD** a servi de modèle de contrôle.
