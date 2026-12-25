@@ -1,9 +1,8 @@
 # -*- coding: utf-8 -*-
 """
 Générateur de la CAO NØDE CAD - Cellule V3 : robot 5 axes à changeur d'outil piloté par bras maître "mimic".
-Projet ISC3 - BUT GMP Alençon - groupe CPD 4.
-
 Dans ce dépôt, la V1.3 (gen_v13.py) n'en reprend que la cellule : convoyeur, bacs et pupitre.
+Projet ISC3 - BUT GMP Alençon - groupe CPD 4.
 
 Lancer avec freecadcmd : écrit les lots de commandes NØDE CAD (un fichier JSON par sous-ensemble) dans
 OUT, avec pour chacun le volume total, le nombre de corps et l'encombrement attendus.
@@ -409,7 +408,7 @@ def piece_bodies(name, look, pl):
     p.box(-15, 15, -15, 15, 0, 25)
     p.edges("chamfer", [(0, 15, 25), (0, -15, 25), (15, 0, 25), (-15, 0, 25)], 1.5)
     p.cyl(13, (0, 0, -0.1), Z_, 1.1, op="cut")
-    t = Piece(name + " - tag", tr(), LOOK["white"], "COM", "Tag RFID autocollant Ø25 (13,56 MHz)", 0.5).cyl(12.5, (0, 0, 0.5), Z_, 0.5)
+    t = Piece(name + " - tag", tr(), LOOK["white"], "COM", "Tag RFID autocollant Ø25 (13,56 MHz)", 0.5).cyl(12.5, (0, 0, 0.1), Z_, 0.9)   # NTAG215 : 0,9 mm d'épaisseur
     return [p.place(pl), t.place(pl)]
 
 

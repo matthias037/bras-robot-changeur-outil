@@ -2,11 +2,11 @@
 """Construit la cellule dans NØDE CAD (outil en ligne de commande) lot par lot, et vérifie chaque lot
 contre le volume total et le nombre de corps calculés par le générateur.
 
-Variables d'environnement : NODECAD_CLI (chemin de node-cad-cli, sinon on le cherche dans le PATH),
+Variables d'environnement : NODE_CAD_CLI (chemin de node-cad-cli, version 0.61 ou plus récente, sinon on le cherche dans le PATH),
 LOTS (dossier des lots, par défaut cao/lots_v13) et BUILD (dossier de sortie, par défaut cao/build_v13)."""
 import json, subprocess, sys, os, time
 B = os.path.dirname(os.path.abspath(__file__))              # dossier cao/ du dépôt
-CLI = os.environ.get("NODECAD_CLI", "node-cad-cli")
+CLI = os.environ.get("NODE_CAD_CLI") or "node-cad-cli"
 LOTS = os.environ.get("LOTS", B + "/lots_v13")
 BUILD = os.environ.get("BUILD", B + "/build_v13")
 os.makedirs(BUILD, exist_ok=True)
@@ -16,7 +16,6 @@ prev = None if first == 1 else BUILD + "/c%02d.nodecad" % (first - 1)
 for i, a in enumerate(att, 1):
     if i < first:
         continue
-    # « fichier » est le nom du lot, cherché dans LOTS (les anciens attendus.json donnaient un chemin complet)
     d = json.load(open(os.path.join(LOTS, os.path.basename(a["fichier"])), encoding="utf-8"))
     d["commands"].append({"command": "inspect.measure", "params": {"summary": True}})
     s = BUILD + "/s%02d.json" % i

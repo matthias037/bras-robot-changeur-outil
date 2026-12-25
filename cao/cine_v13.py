@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Cinématique de la V1.3 - robot 5 axes à carters, servos de l'IUT (MG996R et Parallax Standard), changeur d'outil
+Cinématique de la V1.3 - robot 5 axes à carters, 8 servos MG996R, changeur d'outil
 électrique, bras maître passif.
 Projet ISC3 - BUT GMP Alençon - groupe CPD 4. Unités : mm, degrés.
 
@@ -15,15 +15,30 @@ from FreeCAD import Vector as V, Placement, Rotation
 ZS = 180.0          # hauteur de l'axe J2 au-dessus du plateau
 L1 = 180.0          # J2 -> J3 (bras)
 L2 = 180.0          # J3 -> J4 (avant-bras)
-D5 = 74.0           # J4 -> face arrière du boîtier maître (servo J5 Parallax dans l'axe du roulis)
-XM = 40.0           # longueur du boîtier maître du changeur (verrou à 3 mors et servo Parallax à l'intérieur)
+D5 = 74.0           # J4 -> face arrière du boîtier maître (servo J5 dans l'axe du roulis)
+XM = 40.0           # longueur du boîtier maître du changeur (verrou à 3 mors et son servo à l'intérieur)
 GAP = 0.0           # la plaque outil est plaquée sur la face du changeur par les 3 mors
 Y_UA = (40.0, 96.0)       # bras : flanc intérieur, flanc extérieur (carter de courroie compris)
 Y_FA = 21.5               # demi-épaisseur de l'avant-bras
-TOOLS = {1: dict(nom="Pince parallèle", tcp=58.0), 2: dict(nom="Pince à mors larges", tcp=68.0),
+TOOLS = {1: dict(nom="Pince parallèle", tcp=61.5), 2: dict(nom="Pince à mors larges", tcp=68.0),
          3: dict(nom="Poussoir passif", tcp=77.0)}
-# butées = course réelle des servos : MG996R 180° (J1 direct, J2 et J3 derrière une courroie 3:1, J4 direct), Parallax 180° (J5)
+# butées = course réelle des servos : MG996R 180° (J1, J4 et J5 en prise directe, J2 et J3 derrière une courroie 3:1)
 LIM = {"J1": (-85, 85), "J2": (-15, 45), "J3": (-15, 45), "J4": (-60, 120), "J5": (-90, 90)}
+
+# ---------------------------------------------------------------- compensateur d'épaule (voir calculs_v13.py)
+# Ressort de traction tendu entre une broche du corps (pivot A sur la tourelle) et une broche de la tige (pivot B sur le
+# maneton de l'arbre J2). Géométrie optimisée pour annuler le couple de gravité au joint J2 sur le cycle de tri.
+COMP_A = (16.0, 15.5, 84.5)       # pivot A (x, y, z) ; y = plan du ressort
+COMP_RB, COMP_PHI = 36.0, 63.5    # maneton : rayon et décalage (degrés) vers l'arrière sous l'axe J2
+COMP_PIN_A, COMP_PIN_B = 18.0, 10.0   # broches du ressort : à 18 mm de A et à 10 mm de B
+COMP_REGLAGE = (-5.0, 0.0, 5.0)       # trous de réglage de la précharge dans le corps (13 / 18 / 23 mm de A)
+RESSORT = dict(fil=1.4, dm=9.5, spires=29, fi=6.0, r_broche=1.5)   # ressort de traction (mm, N) et rayon des broches M3
+
+
+def comp_b(q2):
+    """Pivot B (repère monde, tourelle à J1 = 0) pour l'angle J2 q2 (degrés)."""
+    a = math.radians(q2 + COMP_PHI)
+    return V(-COMP_RB * math.sin(a), COMP_A[1], ZS - COMP_RB * math.cos(a))
 
 # ---------------------------------------------------------------- implantation de la cellule
 PHI_PICK = 82.0          # cellule resserrée : tous les postes entre -82° et +82° (J1 en prise directe)
@@ -43,6 +58,7 @@ R_SAFE, Z_SAFE = 190.0, 150.0
 SC_M = 0.6
 M_POS = V(-290.0, -300.0, 0.0)
 M_ZS, M_L1, M_L2, M_D5 = ZS * SC_M, L1 * SC_M, L2 * SC_M, 30.0
+M_TRIG = V(M_D5 + 29.0, 0.0, 25.0)  # pivot de la gâchette dans le repère de la poignée (axe Y), au milieu de son AS5600
 
 
 def rz(a):

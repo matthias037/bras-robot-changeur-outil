@@ -1,17 +1,14 @@
 # -*- coding: utf-8 -*-
-"""Dossier de fabrication de la V1.3 (à la manière du SO-ARM102) : un STL par pièce imprimée, rangé par sous-ensemble,
-et un guide d'impression (profil de réglage par type de pièce, masse, quantité). À lancer dans FreeCAD."""
+"""Dossier de fabrication de la V1.3 (à la manière du SO-ARM102) : un STL par pièce imprimée, rangé par sous-ensemble
+dans fabrication/STL/, et la liste des pièces avec leurs réglages (lots_v13/fabrication.json).
+Lancer : SCRIPT=fabrication_v13.py freecadcmd lancer_fc.py"""
 import os, re, json, collections
 import Part, Mesh, MeshPart
 from FreeCAD import Vector as V
 
-# Dossier cao/ du dépôt (celui de ce script). Si le code est lancé par exec() sans __file__,
-# on prend la variable d'environnement CAO_DIR, sinon le dossier courant.
-_f = globals().get("__file__")
-CAO = os.path.dirname(os.path.abspath(_f)) if _f else os.path.abspath(os.environ.get("CAO_DIR", os.getcwd()))
-DEPOT = os.path.dirname(CAO)                       # racine du dépôt
+CAO = os.path.dirname(os.path.abspath(__file__))                    # dossier cao/ du dépôt
 LOTS = os.path.join(CAO, "lots_v13") + os.sep
-OUTD = globals().get("OUTD", os.path.join(DEPOT, "fabrication"))
+OUTD = globals().get("OUTD", os.path.join(os.path.dirname(CAO), "fabrication"))
 corps = json.load(open(LOTS + "corps.json", encoding="utf-8"))
 ordre = json.load(open(LOTS + "ordre_corps.json", encoding="utf-8"))
 att = json.load(open(LOTS + "attendus.json", encoding="utf-8"))
@@ -28,16 +25,11 @@ for a in att:
         lot_of[b] = a["lot"]
     k0 = a["corps"]
 
-# profils d'impression (repris des réglages publiés du SO-ARM102, adaptés à nos matières)
-PROFILS = collections.OrderedDict([
-    ("A", ("Porteur PET-CF", "PET-CF (Fiberon PET-CF17 ou équivalent)", "0,20 mm", "6", "6 / 6", "30 % cubique",
-           "Recuit conseillé 1 h à 65-70 °C (fluage divisé par 10 dans les essais du SO-ARM102), sauf pièces exposées aux chocs.")),
-    ("B", ("Denture et came", "PET-CF", "0,16 mm", "4", "5 / 5", "100 %", "Pignons, crémaillères, cames, mors : remplissage plein, comme conseillé pour la pince du SO-ARM102.")),
-    ("C", ("Coque PETG", "PETG gris clair (proche RAL 7035)", "0,20 mm", "4", "4 / 4", "25 % gyroïde", "Coques porteuses visibles : face de jointure à plat sur le plateau.")),
-    ("D", ("Carter PLA mat", "PLA mat gris clair", "0,20 mm", "3", "4 / 4", "15 % gyroïde", "Carters, capots, trappes, repères : pièces d'aspect.")),
-    ("E", ("Bras maître PLA", "PLA", "0,20 mm", "3", "4 / 4", "15 % gyroïde", "Le bras maître ne porte rien : léger et rapide à imprimer.")),
-    ("F", ("Souple TPU", "TPU 95A", "0,20 mm", "3", "3 / 3", "100 %", "Patins de mors, embout, patins antidérapants.")),
-])
+# profils d'impression, tous en PLA, sauf F
+REGLAGE = {"A": "6 parois, cubique 35 %", "B": "plein, 100 %", "C": "4 parois, gyroïde 25 %", "D": "3 parois, 15 %", "E": "3 parois, 15 %",
+           "F": "à découper dans du caoutchouc"}
+LEGER = re.compile(r"Potence|Repère")                                # imprimés avec le profil léger, comme la cellule
+COQUE = re.compile(r"Embase - (platine|guide)|Rotor J5 - fourreau|Maître - capuchon")   # petites pièces : 4 parois, comme les coques
 
 
 def profil(nom, mat):
@@ -72,6 +64,11 @@ for b in ordre:
     os.makedirs(d, exist_ok=True)
     s = SH[b].copy()
     bb = s.BoundBox
+    for x0, x1, y0, y1, z0, z1 in c.get("voiles") or []:              # voiles à casser : ils tiennent un plafond trop bas pour un support
+        s = s.fuse(Part.makeBox(x1 - x0, y1 - y0, z1 - z0, V(x0, y0, z0)))
+    if c.get("voiles"):
+        s = s.removeSplitter()
+        assert len(s.Solids) == 1, b
     s.translate(V(-bb.XMin, -bb.YMin, -bb.ZMin))                      # pièce ramenée à l'origine (orientation laissée au trancheur)
     m = MeshPart.meshFromShape(Shape=s, LinearDeflection=0.05, AngularDeflection=0.3, Relative=False)
     fn = safe(("%s %s" % (num, b)).strip()) + ".stl"
@@ -79,36 +76,13 @@ for b in ordre:
     rows.append(dict(lot=LOTN[lot], num=num, nom=b, ref=ref, mat=c["mat"], profil=pr, masse=c["volume"] * RHO[c["mat"]] * (2.0 if pr in ("B", "F") and c["mat"] != "TPU" else 1.0),
                      dims="%.0f × %.0f × %.0f" % (bb.XLength, bb.YLength, bb.ZLength), fichier="STL/%s/%s" % (LOTN[lot], fn)))
 
-# guide d'impression (Markdown)
-MATN = {"PETCF": "PET-CF", "PETG": "PETG", "PLA": "PLA", "TPU": "TPU 95A"}
-L = ["# Guide d'impression de la V1.3", "",
-     "Un fichier STL par pièce imprimée, rangé par sous-ensemble dans `STL/`. Les pièces sont ramenées à l'origine ; "
-     "l'orientation se choisit dans le trancheur (conseils ci-dessous). Masses : volume CAO × densité, à 50 % de matière "
-     "pour les profils A, C, D, E et pleines pour les dentures (B) et le TPU (F). Réglages inspirés de ceux publiés pour le "
-     "SO-ARM102 (Robonine), à valider sur une première impression.", "",
-     "## Profils de réglage", "",
-     "| Profil | Usage | Matière | Couche | Parois | Dessus / dessous | Remplissage | Remarque |", "|---|---|---|---|---|---|---|---|"]
-for k, (u, mat, h, w, tb, inf, rem) in PROFILS.items():
-    L.append("| **%s** | %s | %s | %s | %s | %s | %s | %s |" % (k, u, mat, h, w, tb, inf, rem))
-tot = collections.defaultdict(float)
-for r in rows:
-    tot[r["mat"]] += r["masse"]
-L += ["", "## Filament", "", "| Matière | Pièces | Masse CAO | Avec 30 % de marge |", "|---|---|---|---|"]
-for mat in ("PETCF", "PETG", "PLA", "TPU"):
-    n = sum(1 for r in rows if r["mat"] == mat)
-    L.append("| %s | %d | %.0f g | %.0f g |" % (MATN[mat], n, tot[mat], tot[mat] * 1.3))
-L += ["", "## Conseils d'orientation", "",
-      "- **Demi-coques de tourelle, de bras et d'avant-bras** : face de jointure à plat sur le plateau, supports arborescents dans la coque.",
-      "- **Arbres creux et plateau de tourelle** : axe vertical, bride ou plateau en bas.",
-      "- **Pignons, poulies, disque à cames** : à plat, denture verticale (aucun support).",
-      "- **Mors de verrou et mors de pince** : couchés sur leur grande face, la pointe à 45° vers le haut.",
-      "- **Plaques outils** : face de couplage sur le plateau (planéité de la face d'appui du changeur).",
-      "- **Corps de pince et boîtier du changeur** : ouverture vers le haut, supports dans les logements de servo.",
-      "- **Pièces longues** : lignes de couche dans le sens de la longueur, comme conseillé pour le SO-ARM102.", "",
-      "## Liste des pièces", "", "| Sous-ensemble | Repère | Pièce | Matière | Profil | Encombrement (mm) | Masse (g) | Fichier |",
-      "|---|---|---|---|---|---|---|---|"]
-for r in rows:
-    L.append("| %s | %s | %s | %s | %s | %s | %.0f | `%s` |" % (r["lot"][3:], r["num"], r["nom"], MATN[r["mat"]], r["profil"], r["dims"], r["masse"], r["fichier"]))
-open(os.path.join(OUTD, "Guide_impression_V1.3.md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
-json.dump(dict(pieces=len(rows), masses={MATN[k]: round(v) for k, v in tot.items()}), open(LOTS + "fabrication.json", "w"), ensure_ascii=False)
-print("STL écrits :", len(rows), "| masses (g) :", {MATN[k]: round(v) for k, v in tot.items()})
+for r in rows:                                                          # lu par nomenclature_v13.py
+    leger = r["lot"] == "10 Cellule" and r["mat"] != "TPU" or LEGER.match(r["nom"])
+    r["reglage"] = REGLAGE["D" if leger else "C" if COQUE.match(r["nom"]) else r["profil"]]
+json.dump(rows, open(LOTS + "fabrication.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+faits = {os.path.join(OUTD, r["fichier"]) for r in rows}
+for d, _s, fs in os.walk(os.path.join(OUTD, "STL")):                      # un STL d'une pièce disparue serait imprimé par erreur
+    for f in fs:
+        if f.endswith(".stl") and os.path.join(d, f) not in faits:
+            print("STL ORPHELIN (pièce disparue de la CAO) :", os.path.relpath(os.path.join(d, f), OUTD))
+print("STL écrits :", len(rows))

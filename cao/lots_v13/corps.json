@@ -3,1183 +3,2765 @@
   "mat": "MDF",
   "ref": "Plateau MDF 10 laqué anthracite",
   "mass": null,
-  "volume": 7741317.522,
-  "solides": 1
+  "volume": 7735221.575,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Câbles de table - pupitre": {
+  "mat": "COM",
+  "ref": "Nappe 16 et 3 fils 20 AWG de l'embase au pupitre, 5 fils du moteur",
+  "mass": 15.0,
+  "volume": 42257.405,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Câbles de table - convoyeur": {
+  "mat": "COM",
+  "ref": "Nappe 10 du lecteur RFID et du capteur infrarouge, 5 fils du moteur",
+  "mass": 15.0,
+  "volume": 22630.706,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Câbles de table - bras maître": {
+  "mat": "COM",
+  "ref": "Nappe 16 de l'embase au bras maître et à l'écran tactile, fendue juste avant : 10 fils et 6 fils",
+  "mass": 15.0,
+  "volume": 25593.258,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Câbles de table - capteurs du bras maître": {
+  "mat": "COM",
+  "ref": "10 fils de la nappe 16 : capteurs et bouton du bras maître",
+  "mass": 15.0,
+  "volume": 1863.307,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Câbles de table - écran tactile": {
+  "mat": "COM",
+  "ref": "6 fils de la nappe 16 : alimentation 7,4 V et liaison série de l'écran tactile",
+  "mass": 15.0,
+  "volume": 3498.825,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Câbles de table - capteur Hall 1": {
+  "mat": "COM",
+  "ref": "3 fils du capteur Hall, de la potence 1 à la nappe du pupitre",
+  "mass": 15.0,
+  "volume": 777.125,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Câbles de table - capteur Hall 2": {
+  "mat": "COM",
+  "ref": "3 fils du capteur Hall, de la potence 2 à la nappe du pupitre",
+  "mass": 15.0,
+  "volume": 1035.547,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Câbles de table - capteur Hall 3": {
+  "mat": "COM",
+  "ref": "3 fils du capteur Hall, de la potence 3 à l'embase",
+  "mass": 15.0,
+  "volume": 4095.289,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Câbles de table - alimentation": {
+  "mat": "COM",
+  "ref": "2 fils 20 AWG du bloc 12 V au pupitre, fusible 5 A près du bloc",
+  "mass": 15.0,
+  "volume": 28288.191,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Alimentation 12 V 10 A": {
+  "mat": "COM",
+  "ref": "Bloc secteur 12 V 10 A (prêté ; cotes courantes 199 × 98 × 42, à mesurer)",
+  "mass": 600.0,
+  "volume": 818108.9,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Porte-fusible 5 A": {
+  "mat": "COM",
+  "ref": "Porte-fusible en ligne étanche avec fusible à lame de 5 A, sur le + à la sortie du bloc secteur",
+  "mass": 10.0,
+  "volume": 21868.73,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Patin 1": {
   "mat": "TPU",
   "ref": "1.9 Patin antidérapant Ø20 (TPU 95A)",
   "mass": null,
   "volume": 1256.637,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Patin 2": {
   "mat": "TPU",
   "ref": "1.9 Patin antidérapant Ø20 (TPU 95A)",
   "mass": null,
   "volume": 1256.637,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Patin 3": {
   "mat": "TPU",
   "ref": "1.9 Patin antidérapant Ø20 (TPU 95A)",
   "mass": null,
   "volume": 1256.637,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Patin 4": {
   "mat": "TPU",
   "ref": "1.9 Patin antidérapant Ø20 (TPU 95A)",
   "mass": null,
   "volume": 1256.637,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Embase - fond": {
   "mat": "PETG",
-  "ref": "1.1 Fond d'embase",
+  "ref": "1.1 Fond d'embase à bride (vissé sur le plateau)",
   "mass": null,
-  "volume": 58031.793,
-  "solides": 1
+  "volume": 118039.526,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Embase - capot": {
   "mat": "PETG",
   "ref": "1.2 Capot d'embase",
   "mass": null,
-  "volume": 139836.057,
-  "solides": 1
+  "volume": 154465.967,
+  "solides": 1,
+  "pose": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "axe": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "voiles": null
  },
  "Embase - voyant d'état": {
   "mat": "COM",
-  "ref": "Barrette LED d'état",
-  "mass": 2.0,
-  "volume": 156.96,
-  "solides": 1
+  "ref": "Barrette de 8 LED WS2812 (57 × 10,5 mm), collée",
+  "mass": 4.0,
+  "volume": 1389.6,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Embase - platine d'alimentation": {
+  "mat": "PLA",
+  "ref": "1.5 Platine d'alimentation (2 régulateurs, 2 borniers à leviers)",
+  "mass": null,
+  "volume": 18068.073,
+  "solides": 1,
+  "pose": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "axe": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "voiles": null
+ },
+ "Régulateur J1 (UBEC 4A, 6 V)": {
+  "mat": "COM",
+  "ref": "Régulateur UBEC 4A, cavalier sur 6,0 V (servo J1, moteur du convoyeur)",
+  "mass": 14.0,
+  "volume": 4060.0,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Régulateur Mega (UBEC 4A, 7,4 V)": {
+  "mat": "COM",
+  "ref": "Régulateur UBEC 4A, cavalier sur 7,4 V (abaisseur de la Mega)",
+  "mass": 14.0,
+  "volume": 4060.0,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Bornier à leviers - masse": {
+  "mat": "COM",
+  "ref": "Connecteur à leviers 5 voies (KV415)",
+  "mass": 4.0,
+  "volume": 4295.2,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Bornier à leviers - 12 V puissance": {
+  "mat": "COM",
+  "ref": "Connecteur à leviers 5 voies (KV415)",
+  "mass": 4.0,
+  "volume": 4295.2,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Embase - guide central": {
+  "mat": "PLA",
+  "ref": "1.6 Guide central du faisceau J1 (2 vis dans le capot)",
+  "mass": null,
+  "volume": 4565.051,
+  "solides": 1,
+  "pose": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "axe": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "voiles": null
  },
  "Roulement J1 (6812)": {
   "mat": "COM",
   "ref": "Roulement 6812-2RS (60x78x10)",
-  "mass": null,
+  "mass": 110.0,
   "volume": 19509.29,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Servo J1 (MG996R)": {
   "mat": "COM",
   "ref": "Servomoteur MG996R (fourni par l'IUT)",
   "mass": 55.0,
-  "volume": 30996.144,
-  "solides": 1
+  "volume": 30526.634,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Pignon J1 (40 dents)": {
   "mat": "PETCF",
   "ref": "1.3 Pignon de servo J1 m1 40 dents",
   "mass": null,
-  "volume": 7040.374,
-  "solides": 1
+  "volume": 6828.832,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Arduino Mega 2560": {
   "mat": "COM",
-  "ref": "Arduino Mega 2560",
-  "mass": 37,
-  "volume": 14441.248,
-  "solides": 1
+  "ref": "Arduino Mega 2560 (prêtée par l'IUT), 3 vis M3 × 8 et 2 picots",
+  "mass": 37.0,
+  "volume": 17277.481,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
- "Spirale de câbles J1": {
+ "Carte d'extension de la Mega": {
   "mat": "COM",
-  "ref": "Ruban souple 16 conducteurs (spirale J1)",
-  "mass": 6.0,
-  "volume": 5822.689,
-  "solides": 1
+  "ref": "Carte d'extension à souder pour Mega (102 × 53,3 mm), barrettes et connecteurs",
+  "mass": 45.0,
+  "volume": 36644.323,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Faisceau J1 (10 fils silicone)": {
+  "mat": "COM",
+  "ref": "Faisceau de l'axe J1 : 2 fils 20 AWG et 8 fils 28 AWG, silicone",
+  "mass": 12.0,
+  "volume": 3161.5,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Tourelle - arbre creux": {
   "mat": "PETCF",
   "ref": "2.1 Plateau de tourelle, collerette du 6812, arbre creux et couronne 40 dents",
   "mass": null,
-  "volume": 111724.525,
-  "solides": 1
+  "volume": 103161.414,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Tourelle - cale du roulement J1": {
+  "mat": "PETCF",
+  "ref": "2.8 Cale de la bague intérieure du 6812 (anneau de 1,2 mm)",
+  "mass": null,
+  "volume": 476.517,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Tourelle - bague d'arrêt du roulement J1": {
+  "mat": "PETCF",
+  "ref": "2.7 Bague d'arrêt du roulement J1 (3 vis FHC par en dessous)",
+  "mass": null,
+  "volume": 4487.394,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Tourelle - demi-coque côté courroie": {
   "mat": "PETG",
   "ref": "2.2 Demi-coque de tourelle",
   "mass": null,
-  "volume": 91718.984,
-  "solides": 1
+  "volume": 99076.828,
+  "solides": 1,
+  "pose": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "axe": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "voiles": null
  },
  "Tourelle - demi-coque côté bras": {
   "mat": "PETG",
   "ref": "2.2 Demi-coque de tourelle",
   "mass": null,
-  "volume": 91299.447,
-  "solides": 1
+  "volume": 112283.021,
+  "solides": 1,
+  "pose": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "axe": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "voiles": null
  },
  "Roulement J2 côté courroie": {
   "mat": "COM",
   "ref": "Roulement 6806-2RS (30x42x7)",
-  "mass": null,
-  "volume": 4750.088,
-  "solides": 1
+  "mass": 27.0,
+  "volume": 4738.269,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Roulement J2 côté bras": {
   "mat": "COM",
   "ref": "Roulement 6806-2RS (30x42x7)",
-  "mass": null,
-  "volume": 4750.088,
-  "solides": 1
+  "mass": 27.0,
+  "volume": 4738.269,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Servo J2 (MG996R)": {
   "mat": "COM",
   "ref": "Servomoteur MG996R (fourni par l'IUT)",
   "mass": 55.0,
-  "volume": 30996.144,
-  "solides": 1
+  "volume": 30604.634,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Poulie J2 20 dents": {
   "mat": "PETCF",
-  "ref": "2.4 Poulie GT2 20 dents imprimée (moyeu sur le palonnier)",
+  "ref": "2.4 Poulie GT2 20 dents imprimée (sur la cannelure du servo)",
   "mass": null,
-  "volume": 841.454,
-  "solides": 1
+  "volume": 1180.807,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Courroie J2": {
   "mat": "COM",
   "ref": "Courroie GT2 fermée 6 mm",
-  "mass": null,
-  "volume": 1575.675,
-  "solides": 1
+  "mass": 2.0,
+  "volume": 1716.945,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Carter de courroie J2": {
   "mat": "PLA",
   "ref": "2.3 Carter de courroie J2 (PLA mat)",
   "mass": null,
-  "volume": 12283.574,
-  "solides": 1
+  "volume": 12618.559,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
- "Module d'alimentation A (UBEC 6 V 10 A)": {
+ "Régulateur A (UBEC 6A, 6 V)": {
   "mat": "COM",
-  "ref": "Module d'alimentation A : UBEC 6 V 10 A (J2, J3), bornier",
-  "mass": 25.0,
-  "volume": 3096.0,
-  "solides": 1
+  "ref": "Régulateur UBEC 6A, cavalier sur 6,0 V",
+  "mass": 16.0,
+  "volume": 4914.0,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Carte A (tourelle)": {
+  "mat": "COM",
+  "ref": "Carte à pastilles 51 × 31 mm (à découper et à souder)",
+  "mass": 22.0,
+  "volume": 9839.943,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Compensateur - corps": {
   "mat": "PETCF",
   "ref": "2.5 Compensateur d'épaule - corps (ressort de traction du commerce logé dedans)",
   "mass": null,
-  "volume": 5553.388,
-  "solides": 1
+  "volume": 6250.818,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Compensateur - tige": {
   "mat": "PETCF",
   "ref": "2.6 Compensateur d'épaule - tige",
   "mass": null,
-  "volume": 1577.232,
-  "solides": 1
+  "volume": 1663.22,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Bras - arbre J2": {
   "mat": "PETCF",
-  "ref": "3.1 Arbre creux J2, poulie 60 dents et maneton",
+  "ref": "3.1 Arbre creux J2 (bride, deux rainures, bout à 6 pans)",
   "mass": null,
-  "volume": 42870.775,
-  "solides": 1
+  "volume": 41933.563,
+  "solides": 1,
+  "pose": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "axe": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "voiles": null
+ },
+ "Bras - manivelle du compensateur": {
+  "mat": "PETCF",
+  "ref": "3.6 Manivelle du compensateur (clavetée sur l'arbre J2)",
+  "mass": null,
+  "volume": 6549.105,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Bras - entretoise d'arbre J2": {
+  "mat": "PETCF",
+  "ref": "3.7 Entretoise des roulements J2 (entre la manivelle et le 6806)",
+  "mass": null,
+  "volume": 10187.318,
+  "solides": 1,
+  "pose": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "axe": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "voiles": null
+ },
+ "Bras - poulie J2 60 dents": {
+  "mat": "PETCF",
+  "ref": "3.8 Poulie GT2 60 dents de l'épaule (6 pans, 4 vis FHC)",
+  "mass": null,
+  "volume": 6358.955,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Bras - demi-coque intérieure": {
   "mat": "PETG",
   "ref": "3.2 Demi-coque de bras",
   "mass": null,
-  "volume": 94241.073,
-  "solides": 1
+  "volume": 119850.308,
+  "solides": 1,
+  "pose": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "axe": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "voiles": null
  },
  "Bras - demi-coque extérieure": {
   "mat": "PETG",
   "ref": "3.2 Demi-coque de bras",
   "mass": null,
-  "volume": 90252.002,
-  "solides": 1
+  "volume": 96588.706,
+  "solides": 1,
+  "pose": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "axe": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "voiles": null
  },
  "Roulement J3 intérieur": {
   "mat": "COM",
   "ref": "Roulement 6806-2RS (30x42x7)",
-  "mass": null,
-  "volume": 4750.088,
-  "solides": 1
+  "mass": 27.0,
+  "volume": 4738.269,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Roulement J3 extérieur": {
   "mat": "COM",
   "ref": "Roulement 6806-2RS (30x42x7)",
-  "mass": null,
-  "volume": 4750.088,
-  "solides": 1
+  "mass": 27.0,
+  "volume": 4738.269,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Servo J3 (MG996R)": {
   "mat": "COM",
   "ref": "Servomoteur MG996R (fourni par l'IUT)",
   "mass": 55.0,
-  "volume": 30996.144,
-  "solides": 1
+  "volume": 30604.634,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Poulie J3 20 dents": {
   "mat": "PETCF",
-  "ref": "3.5 Poulie GT2 20 dents imprimée (moyeu sur le palonnier)",
+  "ref": "3.5 Poulie GT2 20 dents imprimée (sur la cannelure du servo)",
   "mass": null,
-  "volume": 841.454,
-  "solides": 1
+  "volume": 1086.253,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Courroie J3": {
   "mat": "COM",
   "ref": "Courroie GT2 fermée 6 mm",
-  "mass": null,
-  "volume": 2387.519,
-  "solides": 1
+  "mass": 2.0,
+  "volume": 2556.945,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Carter de courroie J3": {
   "mat": "PLA",
   "ref": "3.3 Carter de courroie J3 (PLA mat)",
   "mass": null,
-  "volume": 18788.32,
-  "solides": 1
+  "volume": 18837.699,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Capot d'axe J2": {
   "mat": "PLA",
   "ref": "3.4 Capot d'axe J2 (PLA mat)",
   "mass": null,
-  "volume": 11150.337,
-  "solides": 1
+  "volume": 10979.648,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Avant-bras - arbre J3": {
   "mat": "PETCF",
-  "ref": "4.1 Arbre creux J3, tambour de coude et poulie 60 dents",
+  "ref": "4.1 Arbre creux J3 et tambour de coude (bout à 6 pans)",
   "mass": null,
-  "volume": 51578.432,
-  "solides": 1
+  "volume": 52241.154,
+  "solides": 1,
+  "pose": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "axe": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "voiles": null
+ },
+ "Avant-bras - entretoise d'arbre J3": {
+  "mat": "PETCF",
+  "ref": "4.3 Entretoise des roulements J3",
+  "mass": null,
+  "volume": 5485.944,
+  "solides": 1,
+  "pose": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "axe": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "voiles": null
+ },
+ "Avant-bras - poulie J3 60 dents": {
+  "mat": "PETCF",
+  "ref": "4.4 Poulie GT2 60 dents du coude (6 pans, 4 vis FHC)",
+  "mass": null,
+  "volume": 6449.119,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Avant-bras - demi-coque gauche": {
   "mat": "PETG",
   "ref": "4.2 Demi-coque d'avant-bras",
   "mass": null,
-  "volume": 65544.526,
-  "solides": 1
+  "volume": 70895.825,
+  "solides": 1,
+  "pose": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "axe": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "voiles": null
  },
  "Avant-bras - demi-coque droite": {
   "mat": "PETG",
   "ref": "4.2 Demi-coque d'avant-bras",
   "mass": null,
-  "volume": 66343.276,
-  "solides": 1
+  "volume": 73313.178,
+  "solides": 1,
+  "pose": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "axe": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "voiles": null
+ },
+ "Avant-bras - axe creux J4": {
+  "mat": "PETG",
+  "ref": "4.5 Axe creux du palier J4 (glissé de l'intérieur et collé)",
+  "mass": null,
+  "volume": 2060.783,
+  "solides": 1,
+  "pose": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "axe": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "voiles": null
  },
  "Servo J4 (MG996R)": {
   "mat": "COM",
   "ref": "Servomoteur MG996R (fourni par l'IUT)",
   "mass": 55.0,
-  "volume": 30996.144,
-  "solides": 1
+  "volume": 30604.634,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
- "Module d'alimentation B (UBEC 6 V 5 A + MOSFET outil)": {
+ "Régulateur B (UBEC 6A, 6 V)": {
   "mat": "COM",
-  "ref": "Module d'alimentation B : UBEC 6 V 5 A (J4, J5, verrou, pince), MOSFET outil",
-  "mass": 20.0,
-  "volume": 4968.0,
-  "solides": 1
+  "ref": "Régulateur UBEC 6A, cavalier sur 6,0 V",
+  "mass": 16.0,
+  "volume": 4914.0,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Carte B (avant-bras)": {
+  "mat": "COM",
+  "ref": "Carte à pastilles 51 × 31 mm (à découper et à souder)",
+  "mass": 25.0,
+  "volume": 9529.943,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Poignet - corps": {
   "mat": "PETG",
-  "ref": "5.1 Corps de poignet",
+  "ref": "5.1 Corps de poignet (imprimé debout, face du nez sur le plateau)",
   "mass": null,
-  "volume": 161612.303,
-  "solides": 1
+  "volume": 122265.544,
+  "solides": 1,
+  "pose": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "axe": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "voiles": [
+   [
+    235.4,
+    238.15,
+    -0.45,
+    0.45,
+    322.1,
+    329.4
+   ],
+   [
+    235.4,
+    238.15,
+    -5.4,
+    -4.5,
+    370.6,
+    377.9
+   ],
+   [
+    235.4,
+    238.15,
+    4.5,
+    5.4,
+    370.6,
+    377.9
+   ]
+  ]
+ },
+ "Poignet - nez": {
+  "mat": "PETG",
+  "ref": "5.5 Nez de poignet (porte le roulement 6806, 4 vis FHC)",
+  "mass": null,
+  "volume": 36519.373,
+  "solides": 1,
+  "pose": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "axe": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "voiles": null
+ },
+ "Poignet - palonnier du servo J4": {
+  "mat": "COM",
+  "ref": "Palonnier livré avec le MG996R (rond, ou en croix recoupé à Ø24)",
+  "mass": 1.5,
+  "volume": 883.592,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Poignet - trappe": {
   "mat": "PLA",
-  "ref": "5.2 Trappe de poignet (PLA mat)",
+  "ref": "5.2 Trappe de poignet (PLA mat), 4 vis FHC",
   "mass": null,
-  "volume": 2480.24,
-  "solides": 1
+  "volume": 3815.22,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Poignet - capot de passage J4": {
+  "mat": "PLA",
+  "ref": "5.3 Capot de passage des câbles J4 (PLA mat), 2 vis FHC",
+  "mass": null,
+  "volume": 7843.052,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Roulement J4": {
   "mat": "COM",
   "ref": "Roulement 6803-2RS (17x26x5)",
-  "mass": null,
+  "mass": 8.0,
   "volume": 1519.745,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Roulement J5": {
   "mat": "COM",
   "ref": "Roulement 6806-2RS (30x42x7)",
-  "mass": null,
+  "mass": 27.0,
   "volume": 4750.088,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Servo J5 (MG996R)": {
   "mat": "COM",
   "ref": "Servomoteur MG996R (fourni par l'IUT)",
   "mass": 55.0,
-  "volume": 30996.144,
-  "solides": 1
+  "volume": 30604.634,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
- "Spirale de câbles J5": {
+ "Boucle de câbles J5": {
   "mat": "COM",
-  "ref": "Ruban souple 8 conducteurs (spirale J5, ±90°)",
+  "ref": "Boucle de l'axe J5 : 8 fils silicone 28 AWG (sans coupure du module B au changeur)",
   "mass": 2.0,
-  "volume": 1117.169,
-  "solides": 1
+  "volume": 930.951,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Rotor J5 - boîtier du changeur": {
   "mat": "PETG",
   "ref": "5.4 Rotor J5 et boîtier du changeur à 3 mors",
   "mass": null,
-  "volume": 93307.955,
-  "solides": 1
+  "volume": 47829.054,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Rotor J5 - flasque avant du changeur": {
+  "mat": "PETG",
+  "ref": "5.9 Flasque avant du changeur (glissières des mors, 3 vis FHC)",
+  "mass": null,
+  "volume": 44822.503,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Servo de verrou (MG996R)": {
   "mat": "COM",
   "ref": "Servomoteur MG996R (fourni par l'IUT)",
   "mass": 55.0,
-  "volume": 30996.144,
-  "solides": 1
+  "volume": 30604.634,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Pignon de verrou": {
   "mat": "PETCF",
   "ref": "5.6 Pignon de verrou m1 24 dents",
   "mass": null,
-  "volume": 2308.226,
-  "solides": 1
+  "volume": 2693.959,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Disque à cames": {
   "mat": "PETCF",
   "ref": "5.7 Disque à cames et couronne frontale 56 dents (PA-CF ou PETG)",
   "mass": null,
-  "volume": 7890.795,
-  "solides": 1
+  "volume": 7401.729,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Mors de verrou 1": {
   "mat": "PETCF",
   "ref": "5.8 Mors de verrou à pointe 45° (PA-CF ou PETG)",
   "mass": null,
-  "volume": 466.656,
-  "solides": 1
+  "volume": 418.961,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Mors de verrou 2": {
   "mat": "PETCF",
   "ref": "5.8 Mors de verrou à pointe 45° (PA-CF ou PETG)",
   "mass": null,
-  "volume": 466.656,
-  "solides": 1
+  "volume": 418.961,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Mors de verrou 3": {
   "mat": "PETCF",
   "ref": "5.8 Mors de verrou à pointe 45° (PA-CF ou PETG)",
   "mass": null,
-  "volume": 466.656,
-  "solides": 1
+  "volume": 418.961,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Rotor J5 - cale de cannelure": {
+  "mat": "PETG",
+  "ref": "5.10 Cale de 1,3 mm au fond du moyeu du rotor J5",
+  "mass": null,
+  "volume": 23.739,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Rotor J5 - fourreau du connecteur": {
+  "mat": "PLA",
+  "ref": "5.12 Fourreau du connecteur magnétique (collé dans le flasque 5.9)",
+  "mass": null,
+  "volume": 239.701,
+  "solides": 1,
+  "pose": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "axe": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "voiles": null
  },
  "Connecteur magnétique mâle": {
   "mat": "COM",
-  "ref": "Connecteur magnétique 5 points, côté robot (contacts à ressort, 2 A)",
+  "ref": "Connecteur magnétique 4 contacts, côté robot (contacts à ressort, 2 A)",
   "mass": 2.0,
-  "volume": 720.0,
-  "solides": 1
+  "volume": 291.708,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Fin de course du verrou": {
   "mat": "COM",
   "ref": "Micro-interrupteur du verrou (en série avec l'identification)",
   "mass": 1.0,
   "volume": 89.1,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "T1 Plaque outil": {
   "mat": "PETCF",
   "ref": "6.1 Plaque outil (queue à 3 encoches, rainures de râtelier, connecteur)",
   "mass": null,
-  "volume": 39481.894,
-  "solides": 1
+  "volume": 38820.105,
+  "solides": 1,
+  "pose": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "axe": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "voiles": null
  },
  "T1 Connecteur magnétique femelle": {
   "mat": "COM",
-  "ref": "Connecteur magnétique 5 points, côté outil (pastilles + aimants)",
+  "ref": "Connecteur magnétique 4 contacts, côté outil (pastilles et aimants)",
   "mass": 1.5,
-  "volume": 360.0,
-  "solides": 1
+  "volume": 291.199,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "T1 Aimant de présence": {
+  "mat": "COM",
+  "ref": "Aimant néodyme Ø6 × 2 (présence de l'outil sur le râtelier), collé",
+  "mass": 0.4,
+  "volume": 56.549,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "T1 Corps de pince": {
   "mat": "PETG",
   "ref": "6.2 Corps de pince et joues de guidage (servo MG996R)",
   "mass": null,
-  "volume": 31160.697,
-  "solides": 1
+  "volume": 39824.345,
+  "solides": 1,
+  "pose": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "axe": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "voiles": null
  },
  "T1 Tube de guidage 1": {
   "mat": "ALU",
   "ref": "Tube aluminium Ø6 × 4, longueur 86 (guidage des mors)",
   "mass": null,
   "volume": 1350.885,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "T1 Tube de guidage 2": {
   "mat": "ALU",
   "ref": "Tube aluminium Ø6 × 4, longueur 86 (guidage des mors)",
   "mass": null,
   "volume": 1350.885,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "T1 Servo de pince (MG996R)": {
   "mat": "COM",
   "ref": "Servomoteur MG996R (fourni par l'IUT)",
   "mass": 55.0,
-  "volume": 30996.144,
-  "solides": 1
+  "volume": 30604.634,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "T1 Pignon de pince": {
   "mat": "PETCF",
   "ref": "6.3 Pignon de pince m1 12 dents (plein)",
   "mass": null,
-  "volume": 478.905,
-  "solides": 1
+  "volume": 666.926,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "T1 Mors A": {
   "mat": "PETCF",
   "ref": "6.4 Mors coulissant à crémaillère",
   "mass": null,
-  "volume": 4456.657,
-  "solides": 1
+  "volume": 9144.503,
+  "solides": 1,
+  "pose": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "axe": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "voiles": null
  },
  "T1 Patin A": {
   "mat": "TPU",
   "ref": "6.6 Patin de mors (TPU 95A)",
   "mass": null,
   "volume": 256.0,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "T1 Rallonge du mors B": {
+  "mat": "PETCF",
+  "ref": "6.8 Rallonge de guidage du mors B, collée",
+  "mass": null,
+  "volume": 4447.124,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "T1 Mors B": {
   "mat": "PETCF",
   "ref": "6.4 Mors coulissant à crémaillère",
   "mass": null,
-  "volume": 5439.221,
-  "solides": 1
+  "volume": 5408.266,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "T1 Patin B": {
   "mat": "TPU",
   "ref": "6.6 Patin de mors (TPU 95A)",
   "mass": null,
   "volume": 256.0,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Fourche râtelier 1": {
   "mat": "PETCF",
   "ref": "7.1 Fourche de râtelier à entonnoir",
   "mass": null,
-  "volume": 13883.747,
-  "solides": 1
+  "volume": 13654.816,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Potence râtelier 1": {
   "mat": "PETG",
   "ref": "7.2 Potence de râtelier à base frangible",
   "mass": null,
-  "volume": 138613.352,
-  "solides": 1
+  "volume": 145266.699,
+  "solides": 1,
+  "pose": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "axe": [
+   0.848048,
+   -0.529919,
+   0.0
+  ],
+  "voiles": null
  },
  "Capteur Hall râtelier 1": {
   "mat": "COM",
-  "ref": "Capteur à effet Hall + aimant < 2 N",
+  "ref": "Capteur à effet Hall A3144, collé",
   "mass": 1.0,
-  "volume": 72.96,
-  "solides": 1
+  "volume": 18.45,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Repère râtelier 1": {
   "mat": "PLA",
   "ref": "Repère de couleur d'outil (PLA)",
   "mass": null,
   "volume": 230.4,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "T2 Plaque outil": {
   "mat": "PETCF",
   "ref": "6.1 Plaque outil (queue à 3 encoches, rainures de râtelier, connecteur)",
   "mass": null,
-  "volume": 39481.894,
-  "solides": 1
+  "volume": 38820.105,
+  "solides": 1,
+  "pose": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "axe": [
+   0.838671,
+   0.544639,
+   0.0
+  ],
+  "voiles": null
  },
  "T2 Connecteur magnétique femelle": {
   "mat": "COM",
-  "ref": "Connecteur magnétique 5 points, côté outil (pastilles + aimants)",
+  "ref": "Connecteur magnétique 4 contacts, côté outil (pastilles et aimants)",
   "mass": 1.5,
-  "volume": 360.0,
-  "solides": 1
+  "volume": 291.199,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "T2 Aimant de présence": {
+  "mat": "COM",
+  "ref": "Aimant néodyme Ø6 × 2 (présence de l'outil sur le râtelier), collé",
+  "mass": 0.4,
+  "volume": 56.549,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "T2 Corps de pince": {
   "mat": "PETG",
   "ref": "6.2 Corps de pince et joues de guidage (servo MG996R)",
   "mass": null,
-  "volume": 31160.697,
-  "solides": 1
+  "volume": 39824.345,
+  "solides": 1,
+  "pose": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "axe": [
+   0.838671,
+   0.544639,
+   0.0
+  ],
+  "voiles": null
  },
  "T2 Tube de guidage 1": {
   "mat": "ALU",
   "ref": "Tube aluminium Ø6 × 4, longueur 86 (guidage des mors)",
   "mass": null,
   "volume": 1350.885,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "T2 Tube de guidage 2": {
   "mat": "ALU",
   "ref": "Tube aluminium Ø6 × 4, longueur 86 (guidage des mors)",
   "mass": null,
   "volume": 1350.885,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "T2 Servo de pince (MG996R)": {
   "mat": "COM",
   "ref": "Servomoteur MG996R (fourni par l'IUT)",
   "mass": 55.0,
-  "volume": 30996.144,
-  "solides": 1
+  "volume": 30604.634,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "T2 Pignon de pince": {
   "mat": "PETCF",
   "ref": "6.3 Pignon de pince m1 12 dents (plein)",
   "mass": null,
-  "volume": 478.905,
-  "solides": 1
+  "volume": 666.926,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "T2 Mors A": {
   "mat": "PETCF",
   "ref": "6.4 Mors coulissant à crémaillère (larges)",
   "mass": null,
-  "volume": 5880.657,
-  "solides": 1
+  "volume": 10568.503,
+  "solides": 1,
+  "pose": [
+   0.838671,
+   0.544639,
+   0.0
+  ],
+  "axe": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "voiles": null
  },
  "T2 Patin A": {
   "mat": "TPU",
   "ref": "6.6 Patin de mors (TPU 95A)",
   "mass": null,
   "volume": 256.0,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "T2 Mors B": {
   "mat": "PETCF",
   "ref": "6.4 Mors coulissant à crémaillère (larges)",
   "mass": null,
-  "volume": 6863.221,
-  "solides": 1
+  "volume": 11551.067,
+  "solides": 1,
+  "pose": [
+   0.838671,
+   0.544639,
+   0.0
+  ],
+  "axe": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "voiles": null
  },
  "T2 Patin B": {
   "mat": "TPU",
   "ref": "6.6 Patin de mors (TPU 95A)",
   "mass": null,
   "volume": 256.0,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Fourche râtelier 2": {
   "mat": "PETCF",
   "ref": "7.1 Fourche de râtelier à entonnoir",
   "mass": null,
-  "volume": 13883.747,
-  "solides": 1
+  "volume": 13654.816,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Potence râtelier 2": {
   "mat": "PETG",
   "ref": "7.2 Potence de râtelier à base frangible",
   "mass": null,
-  "volume": 138613.352,
-  "solides": 1
+  "volume": 145266.699,
+  "solides": 1,
+  "pose": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "axe": [
+   0.544639,
+   -0.838671,
+   0.0
+  ],
+  "voiles": null
  },
  "Capteur Hall râtelier 2": {
   "mat": "COM",
-  "ref": "Capteur à effet Hall + aimant < 2 N",
+  "ref": "Capteur à effet Hall A3144, collé",
   "mass": 1.0,
-  "volume": 72.96,
-  "solides": 1
+  "volume": 18.45,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Repère râtelier 2": {
   "mat": "PLA",
   "ref": "Repère de couleur d'outil (PLA)",
   "mass": null,
   "volume": 230.4,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "T3 Plaque outil": {
   "mat": "PETCF",
   "ref": "6.1 Plaque outil (queue à 3 encoches, rainures de râtelier, connecteur)",
   "mass": null,
-  "volume": 39481.894,
-  "solides": 1
+  "volume": 38813.225,
+  "solides": 1,
+  "pose": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "axe": [
+   0.990268,
+   0.139173,
+   0.0
+  ],
+  "voiles": null
  },
  "T3 Connecteur magnétique femelle": {
   "mat": "COM",
-  "ref": "Connecteur magnétique 5 points, côté outil (pastilles + aimants)",
+  "ref": "Connecteur magnétique 4 contacts, côté outil (pastilles et aimants)",
   "mass": 1.5,
-  "volume": 360.0,
-  "solides": 1
+  "volume": 291.199,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "T3 Aimant de présence": {
+  "mat": "COM",
+  "ref": "Aimant néodyme Ø6 × 2 (présence de l'outil sur le râtelier), collé",
+  "mass": 0.4,
+  "volume": 56.549,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "T3 Poussoir": {
   "mat": "PETG",
   "ref": "6.5 Poussoir passif",
   "mass": null,
-  "volume": 16047.13,
-  "solides": 1
+  "volume": 21313.214,
+  "solides": 1,
+  "pose": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "axe": [
+   0.990268,
+   0.139173,
+   0.0
+  ],
+  "voiles": null
  },
  "T3 Embout": {
   "mat": "TPU",
   "ref": "6.7 Embout de poussoir (TPU 95A)",
   "mass": null,
   "volume": 598.285,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Fourche râtelier 3": {
   "mat": "PETCF",
   "ref": "7.1 Fourche de râtelier à entonnoir",
   "mass": null,
-  "volume": 13883.747,
-  "solides": 1
+  "volume": 13654.816,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Potence râtelier 3": {
   "mat": "PETG",
   "ref": "7.2 Potence de râtelier à base frangible",
   "mass": null,
-  "volume": 138613.352,
-  "solides": 1
+  "volume": 145266.699,
+  "solides": 1,
+  "pose": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "axe": [
+   0.139173,
+   -0.990268,
+   0.0
+  ],
+  "voiles": null
  },
  "Capteur Hall râtelier 3": {
   "mat": "COM",
-  "ref": "Capteur à effet Hall + aimant < 2 N",
+  "ref": "Capteur à effet Hall A3144, collé",
   "mass": 1.0,
-  "volume": 72.96,
-  "solides": 1
+  "volume": 18.45,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Repère râtelier 3": {
   "mat": "PLA",
   "ref": "Repère de couleur d'outil (PLA)",
   "mass": null,
   "volume": 230.4,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Maître - embase": {
   "mat": "PLA",
   "ref": "8.1 Embase du bras maître",
   "mass": null,
-  "volume": 316879.755,
-  "solides": 1
- },
- "Maître - capteur J1": {
-  "mat": "COM",
-  "ref": "Capteur AS5600 (sortie analogique) + aimant diamétral",
-  "mass": 1.5,
-  "volume": 846.4,
-  "solides": 1
+  "volume": 123456.109,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Maître - tourelle": {
   "mat": "PLA",
   "ref": "8.2 Tourelle du maître",
   "mass": null,
-  "volume": 221803.867,
-  "solides": 1
- },
- "Maître - capteur J2": {
-  "mat": "COM",
-  "ref": "Capteur AS5600 (sortie analogique) + aimant diamétral",
-  "mass": 1.5,
-  "volume": 846.4,
-  "solides": 1
+  "volume": 68074.944,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Maître - bras": {
   "mat": "PLA",
   "ref": "8.3 Bras du maître",
   "mass": null,
-  "volume": 137712.242,
-  "solides": 1
- },
- "Maître - capteur J3": {
-  "mat": "COM",
-  "ref": "Capteur AS5600 (sortie analogique) + aimant diamétral",
-  "mass": 1.5,
-  "volume": 846.4,
-  "solides": 1
+  "volume": 47558.762,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Maître - élastique de compensation": {
   "mat": "COM",
   "ref": "Élastique de compensation de gravité",
   "mass": 1.0,
-  "volume": 551.35,
-  "solides": 1
+  "volume": 649.29,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Maître - avant-bras": {
   "mat": "PLA",
   "ref": "8.4 Avant-bras du maître",
   "mass": null,
-  "volume": 137416.851,
-  "solides": 1
- },
- "Maître - capteur J4": {
-  "mat": "COM",
-  "ref": "Capteur AS5600 (sortie analogique) + aimant diamétral",
-  "mass": 1.5,
-  "volume": 846.4,
-  "solides": 1
+  "volume": 41264.241,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Maître - poignet": {
   "mat": "PLA",
   "ref": "8.5 Poignet du maître",
   "mass": null,
-  "volume": 22351.688,
-  "solides": 1
+  "volume": 15280.95,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
- "Maître - capteur J5": {
-  "mat": "COM",
-  "ref": "Capteur AS5600 (sortie analogique) + aimant diamétral",
-  "mass": 1.5,
-  "volume": 846.4,
-  "solides": 1
+ "Maître - palier J5": {
+  "mat": "PLA",
+  "ref": "8.11 Palier J5 du poignet",
+  "mass": null,
+  "volume": 9406.951,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Maître - poignée": {
   "mat": "PLA",
   "ref": "8.6 Poignée de pilotage",
   "mass": null,
-  "volume": 22946.821,
-  "solides": 1
+  "volume": 20195.93,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - support de capteur de gâchette": {
+  "mat": "PLA",
+  "ref": "8.12 Support de capteur de gâchette",
+  "mass": null,
+  "volume": 6757.123,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Maître - bouton de couplage": {
   "mat": "COM",
-  "ref": "Bouton de couplage (homme mort)",
-  "mass": 2.0,
-  "volume": 353.429,
-  "solides": 1
+  "ref": "Poussoir tactile 6 × 6 × 7 (homme mort), collé",
+  "mass": 0.5,
+  "volume": 159.674,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - capuchon de couplage": {
+  "mat": "PLA",
+  "ref": "8.13 Capuchon du bouton de couplage",
+  "mass": null,
+  "volume": 306.784,
+  "solides": 1,
+  "pose": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "axe": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "voiles": null
  },
  "Maître - capteur de gâchette": {
   "mat": "COM",
-  "ref": "AS5600 de gâchette",
+  "ref": "Capteur magnétique AS5600 (sortie analogique)",
   "mass": 1.5,
-  "volume": 102.4,
-  "solides": 1
+  "volume": 891.4,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Maître - gâchette": {
   "mat": "PLA",
   "ref": "8.7 Gâchette",
   "mass": null,
-  "volume": 1287.412,
-  "solides": 1
+  "volume": 1383.866,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
- "Flasque convoyeur extérieur": {
-  "mat": "PETG",
-  "ref": "2.5 Flasque de convoyeur (PETG fumé, 2 moitiés à queue d'aronde)",
+ "Maître - aimant de gâchette": {
+  "mat": "COM",
+  "ref": "Aimant diamétral Ø6 × 2,5 (livré avec l'AS5600)",
+  "mass": 0.5,
+  "volume": 70.686,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - support de capteur J1": {
+  "mat": "PLA",
+  "ref": "8.9 Support de capteur AS5600 d'articulation",
   "mass": null,
-  "volume": 112025.686,
-  "solides": 1
+  "volume": 15308.936,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - capteur J1": {
+  "mat": "COM",
+  "ref": "Capteur magnétique AS5600 (sortie analogique)",
+  "mass": 1.5,
+  "volume": 891.4,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - roulement J1": {
+  "mat": "COM",
+  "ref": "Roulement 608ZZ (8 × 22 × 7)",
+  "mass": 12.0,
+  "volume": 2309.071,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - porte-aimant J1": {
+  "mat": "PLA",
+  "ref": "8.10 Porte-aimant d'articulation (joint torique 8 × 2)",
+  "mass": null,
+  "volume": 668.962,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - joint torique J1": {
+  "mat": "COM",
+  "ref": "Joint torique 8 × 2 nitrile (friction de l'articulation)",
+  "mass": 0.1,
+  "volume": 103.61,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - aimant J1": {
+  "mat": "COM",
+  "ref": "Aimant diamétral Ø6 × 2,5 (livré avec l'AS5600)",
+  "mass": 0.5,
+  "volume": 70.686,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - support de capteur J2": {
+  "mat": "PLA",
+  "ref": "8.9 Support de capteur AS5600 d'articulation",
+  "mass": null,
+  "volume": 15308.936,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - capteur J2": {
+  "mat": "COM",
+  "ref": "Capteur magnétique AS5600 (sortie analogique)",
+  "mass": 1.5,
+  "volume": 891.4,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - roulement J2": {
+  "mat": "COM",
+  "ref": "Roulement 608ZZ (8 × 22 × 7)",
+  "mass": 12.0,
+  "volume": 2309.071,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - porte-aimant J2": {
+  "mat": "PLA",
+  "ref": "8.10 Porte-aimant d'articulation (joint torique 8 × 2)",
+  "mass": null,
+  "volume": 668.962,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - joint torique J2": {
+  "mat": "COM",
+  "ref": "Joint torique 8 × 2 nitrile (friction de l'articulation)",
+  "mass": 0.1,
+  "volume": 103.61,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - aimant J2": {
+  "mat": "COM",
+  "ref": "Aimant diamétral Ø6 × 2,5 (livré avec l'AS5600)",
+  "mass": 0.5,
+  "volume": 70.686,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - support de capteur J3": {
+  "mat": "PLA",
+  "ref": "8.9 Support de capteur AS5600 d'articulation",
+  "mass": null,
+  "volume": 15308.936,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - capteur J3": {
+  "mat": "COM",
+  "ref": "Capteur magnétique AS5600 (sortie analogique)",
+  "mass": 1.5,
+  "volume": 891.4,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - roulement J3": {
+  "mat": "COM",
+  "ref": "Roulement 608ZZ (8 × 22 × 7)",
+  "mass": 12.0,
+  "volume": 2309.071,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - porte-aimant J3": {
+  "mat": "PLA",
+  "ref": "8.10 Porte-aimant d'articulation (joint torique 8 × 2)",
+  "mass": null,
+  "volume": 668.962,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - joint torique J3": {
+  "mat": "COM",
+  "ref": "Joint torique 8 × 2 nitrile (friction de l'articulation)",
+  "mass": 0.1,
+  "volume": 103.61,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - aimant J3": {
+  "mat": "COM",
+  "ref": "Aimant diamétral Ø6 × 2,5 (livré avec l'AS5600)",
+  "mass": 0.5,
+  "volume": 70.686,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - support de capteur J4": {
+  "mat": "PLA",
+  "ref": "8.9 Support de capteur AS5600 d'articulation",
+  "mass": null,
+  "volume": 15308.936,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - capteur J4": {
+  "mat": "COM",
+  "ref": "Capteur magnétique AS5600 (sortie analogique)",
+  "mass": 1.5,
+  "volume": 891.4,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - roulement J4": {
+  "mat": "COM",
+  "ref": "Roulement 608ZZ (8 × 22 × 7)",
+  "mass": 12.0,
+  "volume": 2309.071,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - porte-aimant J4": {
+  "mat": "PLA",
+  "ref": "8.10 Porte-aimant d'articulation (joint torique 8 × 2)",
+  "mass": null,
+  "volume": 668.962,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - joint torique J4": {
+  "mat": "COM",
+  "ref": "Joint torique 8 × 2 nitrile (friction de l'articulation)",
+  "mass": 0.1,
+  "volume": 103.61,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - aimant J4": {
+  "mat": "COM",
+  "ref": "Aimant diamétral Ø6 × 2,5 (livré avec l'AS5600)",
+  "mass": 0.5,
+  "volume": 70.686,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - support de capteur J5": {
+  "mat": "PLA",
+  "ref": "8.9 Support de capteur AS5600 d'articulation",
+  "mass": null,
+  "volume": 15308.936,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - capteur J5": {
+  "mat": "COM",
+  "ref": "Capteur magnétique AS5600 (sortie analogique)",
+  "mass": 1.5,
+  "volume": 891.4,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - roulement J5": {
+  "mat": "COM",
+  "ref": "Roulement 608ZZ (8 × 22 × 7)",
+  "mass": 12.0,
+  "volume": 2309.071,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - porte-aimant J5": {
+  "mat": "PLA",
+  "ref": "8.10 Porte-aimant d'articulation (joint torique 8 × 2)",
+  "mass": null,
+  "volume": 668.962,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - joint torique J5": {
+  "mat": "COM",
+  "ref": "Joint torique 8 × 2 nitrile (friction de l'articulation)",
+  "mass": 0.1,
+  "volume": 103.61,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Maître - aimant J5": {
+  "mat": "COM",
+  "ref": "Aimant diamétral Ø6 × 2,5 (livré avec l'AS5600)",
+  "mass": 0.5,
+  "volume": 70.686,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Flasque convoyeur extérieur - moitié moteur": {
+  "mat": "PLA",
+  "ref": "10.3 Flasque de convoyeur, moitié moteur",
+  "mass": null,
+  "volume": 58299.268,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Flasque convoyeur extérieur - moitié tendeur": {
+  "mat": "PLA",
+  "ref": "10.4 Flasque de convoyeur, moitié tendeur",
+  "mass": null,
+  "volume": 53418.763,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Palier tendeur extérieur": {
+  "mat": "PLA",
+  "ref": "10.5 Palier du rouleau tendeur (axe imprimé)",
+  "mass": null,
+  "volume": 5769.987,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Guide de centrage extérieur": {
   "mat": "PLA",
-  "ref": "2.6 Guide de centrage",
+  "ref": "10.6 Guide de centrage",
   "mass": null,
-  "volume": 23862.5,
-  "solides": 1
+  "volume": 26082.787,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Équerre extérieur y10": {
   "mat": "PLA",
-  "ref": "2.7 Équerre de fixation",
+  "ref": "10.7 Équerre de fixation",
   "mass": null,
-  "volume": 2864.213,
-  "solides": 1
+  "volume": 2942.628,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Équerre extérieur y180": {
   "mat": "PLA",
-  "ref": "2.7 Équerre de fixation",
+  "ref": "10.7 Équerre de fixation",
   "mass": null,
-  "volume": 2864.213,
-  "solides": 1
+  "volume": 2942.628,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
- "Butée de tendeur extérieur": {
+ "Flasque convoyeur côté robot - moitié moteur": {
   "mat": "PLA",
-  "ref": "2.8 Butée de tendeur",
+  "ref": "10.3 Flasque de convoyeur, moitié moteur",
   "mass": null,
-  "volume": 1439.49,
-  "solides": 1
+  "volume": 59898.895,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
- "Flasque convoyeur côté robot": {
-  "mat": "PETG",
-  "ref": "2.5 Flasque de convoyeur (PETG fumé, 2 moitiés à queue d'aronde)",
+ "Flasque convoyeur côté robot - moitié tendeur": {
+  "mat": "PLA",
+  "ref": "10.4 Flasque de convoyeur, moitié tendeur",
   "mass": null,
-  "volume": 112164.419,
-  "solides": 1
+  "volume": 53418.763,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Palier tendeur côté robot": {
+  "mat": "PLA",
+  "ref": "10.5 Palier du rouleau tendeur (axe imprimé)",
+  "mass": null,
+  "volume": 5769.987,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Guide de centrage côté robot": {
   "mat": "PLA",
-  "ref": "2.6 Guide de centrage",
+  "ref": "10.6 Guide de centrage",
   "mass": null,
-  "volume": 23862.5,
-  "solides": 1
+  "volume": 26082.787,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Équerre côté robot y10": {
   "mat": "PLA",
-  "ref": "2.7 Équerre de fixation",
+  "ref": "10.7 Équerre de fixation",
   "mass": null,
-  "volume": 2864.213,
-  "solides": 1
+  "volume": 2942.628,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Équerre côté robot y180": {
   "mat": "PLA",
-  "ref": "2.7 Équerre de fixation",
+  "ref": "10.7 Équerre de fixation",
   "mass": null,
-  "volume": 2864.213,
-  "solides": 1
- },
- "Butée de tendeur côté robot": {
-  "mat": "PLA",
-  "ref": "2.8 Butée de tendeur",
-  "mass": null,
-  "volume": 1439.49,
-  "solides": 1
+  "volume": 2942.628,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Rouleau d'entraînement": {
   "mat": "PLA",
-  "ref": "2.1 Rouleau d'entraînement",
+  "ref": "10.1 Rouleau d'entraînement",
   "mass": null,
-  "volume": 58878.159,
-  "solides": 1
+  "volume": 58265.005,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Rouleau tendeur": {
   "mat": "PLA",
-  "ref": "2.2 Rouleau tendeur",
+  "ref": "10.2 Rouleau tendeur",
   "mass": null,
-  "volume": 54921.323,
-  "solides": 1
+  "volume": 53627.858,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Roulement 608 n°1": {
   "mat": "COM",
-  "ref": "Roulement 608ZZ (8x22x7)",
+  "ref": "Roulement 608ZZ (8 × 22 × 7)",
   "mass": 12.0,
-  "volume": 2309.071,
-  "solides": 1
+  "volume": 2302.907,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Roulement 608 n°2": {
   "mat": "COM",
-  "ref": "Roulement 608ZZ (8x22x7)",
+  "ref": "Roulement 608ZZ (8 × 22 × 7)",
   "mass": 12.0,
-  "volume": 2309.071,
-  "solides": 1
+  "volume": 2302.907,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Roulement 608 n°3": {
   "mat": "COM",
-  "ref": "Roulement 608ZZ (8x22x7)",
+  "ref": "Roulement 608ZZ (8 × 22 × 7)",
   "mass": 12.0,
-  "volume": 2309.071,
-  "solides": 1
- },
- "Axe d'entraînement": {
-  "mat": "ACIER",
-  "ref": "2.3 Axe fixe M8 L36",
-  "mass": null,
-  "volume": 1809.557,
-  "solides": 1
- },
- "Axe tendeur": {
-  "mat": "ACIER",
-  "ref": "2.4 Tige filetée M8 L96",
-  "mass": null,
-  "volume": 4825.486,
-  "solides": 1
+  "volume": 2302.907,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Bande de convoyeur": {
   "mat": "CAOUT",
   "ref": "Bande 50 mm, développé 680",
   "mass": null,
   "volume": 68566.371,
-  "solides": 1
- },
- "Sole de glissement": {
-  "mat": "PETG",
-  "ref": "2.9 Sole de glissement (PETG)",
-  "mass": null,
-  "volume": 41760.0,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Traverse y90": {
   "mat": "PLA",
-  "ref": "2.10 Traverse",
+  "ref": "10.8 Traverse",
   "mass": null,
-  "volume": 30401.443,
-  "solides": 1
+  "volume": 30454.928,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Traverse y175": {
   "mat": "PLA",
-  "ref": "2.10 Traverse",
+  "ref": "10.8 Traverse",
   "mass": null,
-  "volume": 30401.443,
-  "solides": 1
+  "volume": 30454.928,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Support lecteur RFID": {
   "mat": "PLA",
-  "ref": "2.11 Support lecteur RFID",
+  "ref": "10.10 Support lecteur RFID",
   "mass": null,
-  "volume": 17738.143,
-  "solides": 1
+  "volume": 19147.01,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Lecteur RFID RC522": {
   "mat": "COM",
   "ref": "Module RFID RC522",
   "mass": 9.0,
-  "volume": 3907.2,
-  "solides": 1
+  "volume": 4612.452,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Sole de glissement": {
+  "mat": "PLA",
+  "ref": "10.9 Sole de glissement",
+  "mass": null,
+  "volume": 40964.553,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Moteur pas-à-pas": {
   "mat": "COM",
   "ref": "Moteur pas-à-pas 28BYJ-48",
   "mass": 32.0,
-  "volume": 13318.73,
-  "solides": 1
+  "volume": 12785.886,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Support capteur IR": {
   "mat": "PLA",
-  "ref": "2.12 Support capteur IR",
+  "ref": "10.11 Support capteur IR",
   "mass": null,
-  "volume": 9400.0,
-  "solides": 1
+  "volume": 3743.75,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Capteur IR": {
   "mat": "COM",
   "ref": "Capteur infrarouge d'obstacle",
   "mass": 4.0,
-  "volume": 599.619,
-  "solides": 1
+  "volume": 1603.162,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Bac jaune": {
-  "mat": "PETG",
-  "ref": "4.1 Bac de tri (PETG translucide teinté)",
+  "mat": "PLA",
+  "ref": "10.12 Bac de tri",
   "mass": null,
-  "volume": 56592.0,
-  "solides": 1
+  "volume": 56396.681,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Étiquette bac jaune": {
-  "mat": "PLA",
-  "ref": "Étiquette de couleur (PLA)",
-  "mass": null,
+  "mat": "COM",
+  "ref": "Étiquette de couleur (papier ou vinyle, à coller)",
+  "mass": 0.5,
   "volume": 288.0,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Pièce jaune 1": {
   "mat": "PLA",
-  "ref": "4.2 Pièce à trier avec tag RFID",
+  "ref": "10.13 Pièce à trier avec tag RFID",
   "mass": null,
   "volume": 21838.571,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Pièce jaune 1 - tag": {
   "mat": "COM",
   "ref": "Tag RFID autocollant Ø25 (13,56 MHz)",
   "mass": 0.5,
-  "volume": 245.437,
-  "solides": 1
+  "volume": 441.786,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Pièce jaune 2": {
   "mat": "PLA",
-  "ref": "4.2 Pièce à trier avec tag RFID",
+  "ref": "10.13 Pièce à trier avec tag RFID",
   "mass": null,
   "volume": 21838.571,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Pièce jaune 2 - tag": {
   "mat": "COM",
   "ref": "Tag RFID autocollant Ø25 (13,56 MHz)",
   "mass": 0.5,
-  "volume": 245.437,
-  "solides": 1
+  "volume": 441.786,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Bac rouge": {
-  "mat": "PETG",
-  "ref": "4.1 Bac de tri (PETG translucide teinté)",
+  "mat": "PLA",
+  "ref": "10.12 Bac de tri",
   "mass": null,
-  "volume": 56592.0,
-  "solides": 1
+  "volume": 56396.681,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Étiquette bac rouge": {
-  "mat": "PLA",
-  "ref": "Étiquette de couleur (PLA)",
-  "mass": null,
+  "mat": "COM",
+  "ref": "Étiquette de couleur (papier ou vinyle, à coller)",
+  "mass": 0.5,
   "volume": 288.0,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Pièce rouge 1": {
   "mat": "PLA",
-  "ref": "4.2 Pièce à trier avec tag RFID",
+  "ref": "10.13 Pièce à trier avec tag RFID",
   "mass": null,
   "volume": 21838.571,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Pièce rouge 1 - tag": {
   "mat": "COM",
   "ref": "Tag RFID autocollant Ø25 (13,56 MHz)",
   "mass": 0.5,
-  "volume": 245.437,
-  "solides": 1
+  "volume": 441.786,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Pièce rouge 2": {
   "mat": "PLA",
-  "ref": "4.2 Pièce à trier avec tag RFID",
+  "ref": "10.13 Pièce à trier avec tag RFID",
   "mass": null,
   "volume": 21838.571,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Pièce rouge 2 - tag": {
   "mat": "COM",
   "ref": "Tag RFID autocollant Ø25 (13,56 MHz)",
   "mass": 0.5,
-  "volume": 245.437,
-  "solides": 1
+  "volume": 441.786,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Bac bleu": {
-  "mat": "PETG",
-  "ref": "4.1 Bac de tri (PETG translucide teinté)",
+  "mat": "PLA",
+  "ref": "10.12 Bac de tri",
   "mass": null,
-  "volume": 56592.0,
-  "solides": 1
+  "volume": 56396.681,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Étiquette bac bleu": {
-  "mat": "PLA",
-  "ref": "Étiquette de couleur (PLA)",
-  "mass": null,
+  "mat": "COM",
+  "ref": "Étiquette de couleur (papier ou vinyle, à coller)",
+  "mass": 0.5,
   "volume": 288.0,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Pièce bleu 1": {
   "mat": "PLA",
-  "ref": "4.2 Pièce à trier avec tag RFID",
+  "ref": "10.13 Pièce à trier avec tag RFID",
   "mass": null,
   "volume": 21838.571,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Pièce bleu 1 - tag": {
   "mat": "COM",
   "ref": "Tag RFID autocollant Ø25 (13,56 MHz)",
   "mass": 0.5,
-  "volume": 245.437,
-  "solides": 1
+  "volume": 441.786,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Pièce bleu 2": {
   "mat": "PLA",
-  "ref": "4.2 Pièce à trier avec tag RFID",
+  "ref": "10.13 Pièce à trier avec tag RFID",
   "mass": null,
   "volume": 21838.571,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Pièce bleu 2 - tag": {
   "mat": "COM",
   "ref": "Tag RFID autocollant Ø25 (13,56 MHz)",
   "mass": 0.5,
-  "volume": 245.437,
-  "solides": 1
+  "volume": 441.786,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Pièce cycle": {
   "mat": "PLA",
-  "ref": "4.2 Pièce à trier avec tag RFID",
+  "ref": "10.13 Pièce à trier avec tag RFID",
   "mass": null,
   "volume": 21838.571,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Pièce cycle - tag": {
   "mat": "COM",
   "ref": "Tag RFID autocollant Ø25 (13,56 MHz)",
   "mass": 0.5,
-  "volume": 245.437,
-  "solides": 1
+  "volume": 441.786,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Pièce en attente 1": {
   "mat": "PLA",
-  "ref": "4.2 Pièce à trier avec tag RFID",
+  "ref": "10.13 Pièce à trier avec tag RFID",
   "mass": null,
   "volume": 21838.571,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Pièce en attente 1 - tag": {
   "mat": "COM",
   "ref": "Tag RFID autocollant Ø25 (13,56 MHz)",
   "mass": 0.5,
-  "volume": 245.437,
-  "solides": 1
+  "volume": 441.786,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Pièce en attente 2": {
   "mat": "PLA",
-  "ref": "4.2 Pièce à trier avec tag RFID",
+  "ref": "10.13 Pièce à trier avec tag RFID",
   "mass": null,
   "volume": 21838.571,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Pièce en attente 2 - tag": {
   "mat": "COM",
   "ref": "Tag RFID autocollant Ø25 (13,56 MHz)",
   "mass": 0.5,
-  "volume": 245.437,
-  "solides": 1
+  "volume": 441.786,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Boîtier de pupitre": {
   "mat": "PLA",
-  "ref": "5.1 Boîtier de pupitre",
+  "ref": "10.14 Boîtier de pupitre (ouvert dessous)",
   "mass": null,
-  "volume": 182754.394,
-  "solides": 1
+  "volume": 157214.736,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Fond de pupitre": {
+  "mat": "PLA",
+  "ref": "10.15 Fond de pupitre (4 vis)",
+  "mass": null,
+  "volume": 68823.389,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Driver ULN2003": {
   "mat": "COM",
   "ref": "Driver ULN2003",
-  "mass": 7,
-  "volume": 1792.0,
-  "solides": 1
+  "mass": 7.0,
+  "volume": 3108.0,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Module relais 12 V": {
+  "mat": "COM",
+  "ref": "Module relais 30 A, bobine 12 V (coupe le 12 V des servos à l'arrêt d'urgence)",
+  "mass": 40.0,
+  "volume": 29100.8,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Carte P (pupitre)": {
+  "mat": "COM",
+  "ref": "Carte à pastilles 51 × 31 mm (à découper et à souder)",
+  "mass": 20.0,
+  "volume": 9733.943,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Écran LCD 16x2": {
   "mat": "COM",
   "ref": "Écran LCD 16x2 I2C",
   "mass": 35.0,
-  "volume": 16836.0,
-  "solides": 1
+  "volume": 27038.479,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Arrêt d'urgence - corps": {
   "mat": "COM",
-  "ref": "Bouton d'arrêt d'urgence Ø22",
+  "ref": "Bouton d'arrêt d'urgence Ø22 à accrochage, contact NF",
   "mass": 30.0,
-  "volume": 11484.877,
-  "solides": 1
+  "volume": 50098.068,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Arrêt d'urgence - coup de poing": {
   "mat": "COM",
   "ref": "Bouton d'arrêt d'urgence Ø22",
   "mass": 10.0,
-  "volume": 18849.556,
-  "solides": 1
+  "volume": 22506.511,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Bouton Marche": {
   "mat": "COM",
   "ref": "Bouton poussoir Ø16",
   "mass": 8.0,
-  "volume": 4346.001,
-  "solides": 1
+  "volume": 7361.93,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Bouton Réarmement": {
   "mat": "COM",
   "ref": "Bouton poussoir Ø16",
   "mass": 8.0,
-  "volume": 4346.001,
-  "solides": 1
+  "volume": 7361.93,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "LED yellow": {
   "mat": "COM",
   "ref": "LED 5 mm",
   "mass": 0.3,
   "volume": 137.445,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "LED red": {
   "mat": "COM",
   "ref": "LED 5 mm",
   "mass": 0.3,
   "volume": 137.445,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "LED blue": {
   "mat": "COM",
   "ref": "LED 5 mm",
   "mass": 0.3,
   "volume": 137.445,
-  "solides": 1
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  },
  "Sélecteur AUTO / MIMIC": {
   "mat": "COM",
-  "ref": "Commutateur rotatif 2 positions",
-  "mass": 12.0,
-  "volume": 2322.621,
-  "solides": 1
+  "ref": "Interrupteur à bascule KCD1 : sélecteur AUTO / MIMIC",
+  "mass": 5.0,
+  "volume": 4634.24,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Interrupteur général": {
+  "mat": "COM",
+  "ref": "Interrupteur à bascule KCD1 : 12 V général",
+  "mass": 5.0,
+  "volume": 4634.24,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Boîtier d'écran tactile": {
+  "mat": "PLA",
+  "ref": "10.17 Boîtier de l'écran tactile (ouvert dessous)",
+  "mass": null,
+  "volume": 88899.392,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Fond d'écran tactile": {
+  "mat": "PLA",
+  "ref": "10.18 Fond du boîtier de l'écran tactile (4 vis)",
+  "mass": null,
+  "volume": 30767.984,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Écran tactile - circuit": {
+  "mat": "COM",
+  "ref": "Écran tactile 2,8 pouces Adafruit 1770 (prêté par l'IUT), ILI9341, dalle résistive",
+  "mass": 22.0,
+  "volume": 10127.789,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Écran tactile - dalle": {
+  "mat": "COM",
+  "ref": "Écran tactile 2,8 pouces Adafruit 1770 : dalle",
+  "mass": 18.0,
+  "volume": 15224.0,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Écran tactile - image": {
+  "mat": "COM",
+  "ref": "Écran tactile 2,8 pouces Adafruit 1770 : zone affichée 43,2 × 57,6",
+  "mass": 0.1,
+  "volume": 248.832,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Arduino Uno R4 WiFi": {
+  "mat": "COM",
+  "ref": "Arduino Uno R4 WiFi (prêtée par l'IUT) : pilote l'écran tactile",
+  "mass": 25.0,
+  "volume": 13576.307,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Coin de calage de l'alimentation 1": {
+  "mat": "PLA",
+  "ref": "10.16 Coin de calage de l'alimentation",
+  "mass": null,
+  "volume": 5194.436,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Coin de calage de l'alimentation 2": {
+  "mat": "PLA",
+  "ref": "10.16 Coin de calage de l'alimentation",
+  "mass": null,
+  "volume": 5194.436,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Coin de calage de l'alimentation 3": {
+  "mat": "PLA",
+  "ref": "10.16 Coin de calage de l'alimentation",
+  "mass": null,
+  "volume": 5194.436,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
+ },
+ "Coin de calage de l'alimentation 4": {
+  "mat": "PLA",
+  "ref": "10.16 Coin de calage de l'alimentation",
+  "mass": null,
+  "volume": 5194.436,
+  "solides": 1,
+  "pose": null,
+  "axe": null,
+  "voiles": null
  }
 }

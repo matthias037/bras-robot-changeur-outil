@@ -1,0 +1,201 @@
+{
+ "masses_g": {
+  "Bras": 471,
+  "Avant-bras": 343,
+  "Poignet": 231,
+  "Rotor J5": 140,
+  "Disque à cames": 9,
+  "Mors de verrou 1": 1,
+  "Mors de verrou 2": 1,
+  "Mors de verrou 3": 1,
+  "Pignon de verrou": 3,
+  "T1 Outil": 137,
+  "T1 Pignon": 1,
+  "T1 Mors A": 12,
+  "T1 Mors B": 12
+ },
+ "masse_mobile_g": 1462,
+ "gravite_Nm": {
+  "cycle": [
+   2.19,
+   1.37,
+   0.02
+  ],
+  "pire": [
+   3.34,
+   2.04,
+   0.63
+  ]
+ },
+ "ressort": {
+  "fil": 1.4,
+  "d_moyen": 9.5,
+  "d_ext": 10.9,
+  "spires": 29,
+  "tension_initiale_N": 6.0,
+  "raideur_N_mm": 1.53,
+  "L0_mm": 57.2,
+  "entraxe_mm": [
+   83.5,
+   118.1
+  ],
+  "allongement_mm": [
+   1.3,
+   35.9
+  ],
+  "effort_N": [
+   8.0,
+   60.8
+  ],
+  "tau_max_MPa": 654,
+  "tau_adm_MPa": 715,
+  "tau_initiale_MPa": 53,
+  "Rm_MPa": 2167,
+  "indice": 6.8
+ },
+ "compensateur": {
+  "trou_conseille_mm": 13.0,
+  "effort_max_a_ce_trou_N": 68.4,
+  "tau_max_a_ce_trou_MPa": 736,
+  "tau_adm_statique_MPa": 975,
+  "A": [
+   16.0,
+   15.5,
+   84.5
+  ],
+  "rb": 36.0,
+  "phi": 63.5,
+  "broches": [
+   18.0,
+   10.0
+  ],
+  "residu_Nm": {
+   "13 mm": [
+    0.47,
+    1.56
+   ],
+   "18 mm": [
+    0.72,
+    1.76
+   ],
+   "23 mm": [
+    0.97,
+    1.96
+   ]
+  },
+  "sans_ressort_Nm": [
+   2.19,
+   3.34
+  ]
+ },
+ "servos": {
+  "J2": {
+   "cycle_Nm": 0.165,
+   "pire_Nm": 0.547,
+   "cycle_pct": 15,
+   "pire_pct": 51
+  },
+  "J3": {
+   "cycle_Nm": 0.481,
+   "pire_Nm": 0.716,
+   "cycle_pct": 45,
+   "pire_pct": 66
+  },
+  "J4": {
+   "cycle_Nm": 0.02,
+   "pire_Nm": 0.63,
+   "cycle_pct": 2,
+   "pire_pct": 58
+  }
+ },
+ "j1": {
+  "inertie_kgm2": 0.1473,
+  "alpha_max_rad_s2": 7.3,
+  "limite_a_programmer_rad_s2": 2.5,
+  "couple_a_la_limite_Nm": 0.37,
+  "pointe_EF_MPa": {
+   "limite": 20,
+   "calage du servo": 60
+  },
+  "contrainte_dent_MPa": {
+   "limite": 7.9,
+   "alpha 5 rad/s2": 15.8,
+   "alpha 10 rad/s2": 31.6,
+   "calage du servo": 23.1
+  }
+ },
+ "dentures_au_calage_MPa": {
+  "pignon de pince 12 dents (2 crémaillères)": 73.0,
+  "pignon de verrou 24 dents": 49.0
+ },
+ "effort_de_serrage_pince_N": {
+  "20 % du couple": 18,
+  "calage": 90
+ },
+ "courroies": {
+  "J2": {
+   "longueur": 200,
+   "tension_utile_pire_N": 82,
+   "tension_au_calage_N": 170
+  },
+  "J3": {
+   "longueur": 300,
+   "tension_utile_pire_N": 107,
+   "tension_au_calage_N": 170
+  }
+ },
+ "cannelures": {
+  "capacite_Nm": 2.6,
+  "calage_servo_Nm": 1.08,
+  "coefficient": 2.4,
+  "moyeux": [
+   {
+    "piece": "Pignon J1 (40 dents)",
+    "matiere": 6.0,
+    "vis": 6,
+    "lamage": 3.0,
+    "en_prise": 3.0
+   },
+   {
+    "piece": "Poulie J2 20 dents",
+    "matiere": 9.25,
+    "vis": 10,
+    "lamage": 2.25,
+    "en_prise": 3.0
+   },
+   {
+    "piece": "Poulie J3 20 dents",
+    "matiere": 7.5,
+    "vis": 10,
+    "lamage": 0.5,
+    "en_prise": 3.0
+   },
+   {
+    "piece": "Pignon de verrou",
+    "matiere": 7.2,
+    "vis": 10,
+    "lamage": 0.2,
+    "en_prise": 3.0
+   },
+   {
+    "piece": "T1 Pignon de pince",
+    "matiere": 6.7,
+    "vis": 8,
+    "lamage": 3.0,
+    "en_prise": 4.3
+   },
+   {
+    "piece": "T2 Pignon de pince",
+    "matiere": 6.7,
+    "vis": 8,
+    "lamage": 3.0,
+    "en_prise": 4.3
+   }
+  ]
+ },
+ "arbre_J2": {
+  "couple_max_Nm": 3.08,
+  "contrainte_MPa": 0.82,
+  "effort_par_vis_bride_N": 35
+ }
+}

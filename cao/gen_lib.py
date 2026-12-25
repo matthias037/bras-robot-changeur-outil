@@ -215,6 +215,7 @@ class Piece:
         if name in BODIES:
             raise ValueError("corps déjà défini : " + name)
         self.name, self.F, self.cmds, self.shape = name, frame, [], None
+        self.MV = Placement()          # déplacements appliqués après la construction (place)
         COLORS[name] = color
         META[name] = dict(mat=mat, ref=ref or name, mass=mass)
 
@@ -367,6 +368,7 @@ class Piece:
                [q(m.A31), q(m.A32), q(m.A33), q(m.A34)]]
         self.cmds.append({"command": "solid.move", "params": {"bodies": [self.name], "matrix": mat, "tolerance": 1e-6,
                                                               "name": "Placement " + self.name}})
+        self.MV = pl.multiply(self.MV)
         self.shape = self.shape.copy()
         self.shape.Placement = pl.multiply(self.shape.Placement)
         return self

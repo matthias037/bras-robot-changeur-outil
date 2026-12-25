@@ -4,7 +4,7 @@ Assemblage et études de mouvement NØDE CAD de la V1.3.
 Écrit lots_v13/11_assemblage.json (composants, liaisons, couplages) et lots_v13/12_mouvements.json
 (tri d'une pièce puis échange de la pince 1 contre la pince à mors larges, pilotés par le seul bras maître).
 """
-import sys, os, json, math, importlib
+import os, sys, json, math, importlib
 # Dossier cao/ du dépôt (celui de ce script). Si le code est lancé par exec() sans __file__,
 # on prend la variable d'environnement CAO_DIR, sinon le dossier courant.
 _f = globals().get("__file__")
@@ -16,13 +16,10 @@ from FreeCAD import Vector as V, Placement, Rotation
 import cine_v13 as K
 importlib.reload(K)
 
-D = HERE + "/lots_v13/"
+D = globals().get("LOTS", HERE + "/lots_v13/")
 ordre = json.load(open(D + "ordre_corps.json", encoding="utf-8"))
 N = globals().get("NSEG", 10)
-# ANIM : dossier des images de l'animation (None : pas d'export), donné par la variable globale ou d'environnement
-# ANIM (ex. : ANIM=anim_v13 freecadcmd gen_assemblage_v13.py). Le lot 12_mouvements.json fourni utilise « anim_v13 »,
-# un chemin relatif au dossier cao/, d'où pipeline_v13.sh lance node-cad-cli.
-ANIM = globals().get("ANIM", os.environ.get("ANIM"))
+ANIM = globals().get("ANIM")
 CAM = globals().get("CAM")
 SIZE = globals().get("SIZE", (1280, 800))
 pt = lambda v: [round(v.x, 6), round(v.y, 6), round(v.z, 6)]
@@ -35,12 +32,12 @@ def g(name, pred):
 
 st = lambda *p: (lambda b: b.startswith(p))
 eq = lambda *n: (lambda b: b in n)
-g("Tourelle", lambda b: b.startswith(("Tourelle - ", "Roulement J2", "Servo J2", "Poulie J2", "Courroie J2", "Carter de courroie J2", "Module d'alimentation A")))
+g("Tourelle", lambda b: b.startswith(("Tourelle - ", "Roulement J2", "Servo J2", "Poulie J2", "Courroie J2", "Carter de courroie J2", "Régulateur A", "Carte A")))
 g("Compensateur - corps", eq("Compensateur - corps"))
 g("Compensateur - tige", eq("Compensateur - tige"))
 g("Bras", lambda b: b.startswith(("Bras - ", "Roulement J3", "Servo J3", "Poulie J3", "Courroie J3", "Carter de courroie J3", "Capot d'axe J2")))
-g("Avant-bras", lambda b: b.startswith(("Avant-bras - ", "Servo J4", "Module d'alimentation B")))
-g("Poignet", lambda b: b.startswith(("Poignet - ", "Roulement J4", "Roulement J5", "Servo J5", "Spirale de câbles J5")))
+g("Avant-bras", lambda b: b.startswith(("Avant-bras - ", "Servo J4", "Régulateur B", "Carte B")))
+g("Poignet", lambda b: b.startswith(("Poignet - ", "Roulement J4", "Roulement J5", "Servo J5", "Boucle de câbles J5")))
 g("Pignon J1", eq("Pignon J1 (40 dents)"))
 g("Rotor J5", lambda b: b.startswith(("Rotor J5", "Servo de verrou", "Fin de course", "Connecteur magnétique mâle")))
 g("Pignon de verrou", eq("Pignon de verrou"))
@@ -49,19 +46,25 @@ for _k in (1, 2, 3):
     g("Mors de verrou %d" % _k, eq("Mors de verrou %d" % _k))
 for k in (1, 2, 3):
     n = "T%d " % k
-    mv = (n + "Pignon de pince", n + "Mors A", n + "Patin A", n + "Mors B", n + "Patin B")
+    mv = (n + "Pignon de pince", n + "Mors A", n + "Patin A", n + "Mors B", n + "Rallonge du mors B", n + "Patin B")
     g(n + "Outil", lambda b, n=n, mv=mv: b.startswith(n) and b not in mv)
     if k in (1, 2):
         g(n + "Pignon", eq(n + "Pignon de pince"))
         g(n + "Mors A", eq(n + "Mors A", n + "Patin A"))
-        g(n + "Mors B", eq(n + "Mors B", n + "Patin B"))
+        g(n + "Mors B", eq(n + "Mors B", n + "Rallonge du mors B", n + "Patin B"))
 g("Pièce cycle", eq("Pièce cycle", "Pièce cycle - tag"))
-g("Maître - tourelle", eq("Maître - tourelle", "Maître - capteur J2"))
-g("Maître - bras", eq("Maître - bras", "Maître - capteur J3", "Maître - élastique de compensation"))
-g("Maître - avant-bras", eq("Maître - avant-bras", "Maître - capteur J4"))
-g("Maître - poignet", eq("Maître - poignet", "Maître - capteur J5"))
-g("Maître - poignée", eq("Maître - poignée", "Maître - bouton de couplage", "Maître - capteur de gâchette"))
-g("Maître - gâchette", eq("Maître - gâchette"))
+# bras maître : le porteur d'une articulation garde son 608, son support de capteur et l'AS5600 ; l'enfant emporte le
+# porte-aimant, le joint torique et l'aimant (ceux de J1 restent avec l'embase, fixe). L'élastique, dessiné droit, suit la
+# tourelle : il est dans un plan à part (Y < 21) et le bras tourne sans le toucher.
+MJ_P = lambda *j: sum((("Maître - support de capteur " + x, "Maître - capteur " + x, "Maître - roulement " + x) for x in j), ())
+MJ_E = lambda *j: sum((("Maître - porte-aimant " + x, "Maître - joint torique " + x, "Maître - aimant " + x) for x in j), ())
+g("Maître - tourelle", eq("Maître - tourelle", "Maître - élastique de compensation", *MJ_P("J1", "J2")))   # élastique accroché au poteau
+g("Maître - bras", eq("Maître - bras", *MJ_E("J2", "J3")))
+g("Maître - avant-bras", eq("Maître - avant-bras", *MJ_P("J3", "J4")))
+g("Maître - poignet", eq("Maître - poignet", "Maître - palier J5", *(MJ_E("J4") + MJ_P("J5"))))
+g("Maître - poignée", eq("Maître - poignée", "Maître - support de capteur de gâchette", "Maître - bouton de couplage", "Maître - capuchon de couplage",
+                        "Maître - capteur de gâchette", *MJ_E("J5")))
+g("Maître - gâchette", eq("Maître - gâchette", "Maître - aimant de gâchette"))
 moving = set(b for v in G.values() for b in v)
 cellule = [b for b in ordre if b not in moving]
 
@@ -102,7 +105,7 @@ rev("J5", "Poignet", "Rotor J5", W, Xv, L["J5"])
 # verrou : pignon du servo (axe Z) et pêne coulissant selon +Y (0 = verrouillé, 6 = ouvert), pilotés ensemble
 # verrou à 3 mors : pignon du servo (axe Z) -> couronne frontale du disque à cames (axe X) -> 3 mors radiaux
 XF = K.D5 + K.XM
-X_LK, Z_LK = XF - 25.0, 26.0
+X_LK, Z_LK = XF - 25.0, 24.8                      # bout d'arbre du servo de verrou (gen_v13.py)
 JAWS = [90.0, 210.0, 330.0]
 LOCK_MM = 3.0                                     # course radiale des mors
 DISC_DEG = -54.0                                  # rotation du disque pour ouvrir
@@ -116,10 +119,11 @@ for _k, _a in enumerate(JAWS, 1):
 rev("Pignon J1 axe", "Cellule", "Pignon J1", V(40, 0, 51), Zv, (-400, 400))
 C("joint.gear", a="J1", b="Pignon J1 axe", ra=20, rb=20, quiet=True)
 # compensateur d'épaule : boucle fermée pivot A - glissière - pivot B
-A = V(0, 20, 80)
-B = V(0, 20, K.ZS - 32)
+A = V(*K.COMP_A)
+B = K.comp_b(0.0)
+Uc = (B - A).normalize()
 rev("Compensateur pivot A", "Tourelle", "Compensateur - corps", A, Yv, (-90, 90))
-sld("Compensateur course", "Compensateur - corps", "Compensateur - tige", A, Zv, (-2, 45))
+sld("Compensateur course", "Compensateur - corps", "Compensateur - tige", A, Uc, (-12, 28))
 rev("Compensateur pivot B", "Compensateur - tige", "Bras", B, Yv, (-120, 120))
 # outils : pince 1 sur le rotor, pinces 2 et 3 sur leurs râteliers
 FCp = K.coupling([0, 0, 0, 0, 0])
@@ -151,7 +155,7 @@ rev("Maître J3", "Maître - bras", "Maître - avant-bras", ME, Yv, L["J3"])
 rev("Maître J4", "Maître - avant-bras", "Maître - poignet", MW, Yv, L["J4"])
 rev("Maître J5", "Maître - poignet", "Maître - poignée", MW, Xv, L["J5"])
 TRIG_MAX = 12.0
-rev("Maître gâchette", "Maître - poignée", "Maître - gâchette", MW + V(K.M_D5 + 18, 0, 20), Yv, (-1, TRIG_MAX + 1))
+rev("Maître gâchette", "Maître - poignée", "Maître - gâchette", MW + K.M_TRIG, Yv, (-1, TRIG_MAX + 1))
 for m, f in (("Maître J1", "J1"), ("Maître J2", "J2"), ("Maître J3", "J3"), ("Maître J4", "J4"), ("Maître J5", "J5")):
     C("joint.motion_link", a=m, b=f, ratio=1, quiet=True)
 PIN_OPEN = -math.degrees(OPEN_MM / RP)            # rotation du pignon (négative) pour 8 mm d'ouverture par mors

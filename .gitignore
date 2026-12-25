@@ -14,6 +14,8 @@ cao/anim_v13/
 cao/anim_tmp/
 cao/vues_v13/
 cao/lots_v3/
+cao/lots_v13/reference.brep
+cao/lots_v13/balayage_*.json
 
 # Export URDF : trop lourd pour le dépôt, publié dans la Release
 simulation/

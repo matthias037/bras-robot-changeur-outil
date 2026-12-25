@@ -1,0 +1,225 @@
+[
+ {
+  "trajet": "Table -> embase : 3 nappes, 12 V et capteurs",
+  "forme": [
+   8,
+   2,
+   2.75
+  ],
+  "libre": true,
+  "touche": []
+ },
+ {
+  "trajet": "Embase : nappes vers la carte d'extension",
+  "forme": [
+   8,
+   2,
+   2.75
+  ],
+  "libre": true,
+  "touche": []
+ },
+ {
+  "trajet": "Embase : 12 V vers la platine",
+  "forme": 2.2,
+  "libre": true,
+  "touche": []
+ },
+ {
+  "trajet": "Voyant d'état -> haut de la platine -> carte d'extension",
+  "forme": 1.4,
+  "libre": true,
+  "touche": []
+ },
+ {
+  "trajet": "Carte d'extension -> guide central",
+  "forme": 3.1,
+  "libre": true,
+  "touche": []
+ },
+ {
+  "trajet": "Guide central -> arbre creux -> passant de tourelle",
+  "forme": 3.1,
+  "libre": true,
+  "touche": []
+ },
+ {
+  "trajet": "Carte A -> arbre J2",
+  "forme": 3.1,
+  "libre": true,
+  "touche": []
+ },
+ {
+  "trajet": "Régulateur A -> carte A, sous le compensateur",
+  "forme": 1.9,
+  "libre": true,
+  "touche": []
+ },
+ {
+  "trajet": "Arbre J2 -> les deux colliers du bras",
+  "forme": 3.1,
+  "libre": true,
+  "touche": []
+ },
+ {
+  "trajet": "Colliers du bras -> arbre J3",
+  "forme": 2.6,
+  "libre": true,
+  "touche": []
+ },
+ {
+  "trajet": "Arbre J3 -> passant -> carte B",
+  "forme": 2.6,
+  "libre": true,
+  "touche": []
+ },
+ {
+  "trajet": "Carte B -> passants -> fente de l'avant-bras",
+  "forme": [
+   4,
+   3
+  ],
+  "libre": true,
+  "touche": []
+ },
+ {
+  "trajet": "Fente -> axe creux J4",
+  "forme": [
+   6,
+   2
+  ],
+  "libre": true,
+  "touche": []
+ },
+ {
+  "trajet": "Axe creux J4 : de la lumière au capot",
+  "forme": [
+   4,
+   3
+  ],
+  "libre": true,
+  "touche": []
+ },
+ {
+  "trajet": "Axe creux J4 -> capot -> canal de la joue",
+  "forme": [
+   4,
+   3
+  ],
+  "libre": true,
+  "touche": []
+ },
+ {
+  "trajet": "Servo J5 -> canal",
+  "forme": [
+   3,
+   1
+  ],
+  "libre": true,
+  "touche": []
+ },
+ {
+  "trajet": "Canal du poignet et du nez -> boucle J5",
+  "forme": [
+   4,
+   2
+  ],
+  "libre": true,
+  "touche": []
+ },
+ {
+  "trajet": "Boucle J5 -> chambre du changeur",
+  "forme": 2.2,
+  "libre": true,
+  "touche": []
+ },
+ {
+  "trajet": "Chambre du changeur -> connecteur",
+  "forme": [
+   4,
+   1,
+   1.22
+  ],
+  "libre": true,
+  "touche": []
+ },
+ {
+  "trajet": "Connecteur de l'outil -> corps de pince",
+  "forme": [
+   2,
+   2
+  ],
+  "libre": true,
+  "touche": []
+ },
+ {
+  "trajet": "Pupitre : câbles 12 V",
+  "forme": 2.8,
+  "libre": true,
+  "touche": []
+ },
+ {
+  "trajet": "Pupitre : nappe de l'embase vers la carte P",
+  "forme": [
+   16,
+   1,
+   1.27
+  ],
+  "libre": true,
+  "touche": []
+ },
+ {
+  "trajet": "Écran : nappe 6 fils, du mur au bornier de l'Uno R4",
+  "forme": 2.0,
+  "libre": true,
+  "touche": []
+ },
+ {
+  "trajet": "Écran : fils Dupont de l'Uno R4 (D6 à D13) à l'écran",
+  "forme": [
+   13,
+   1,
+   1.6
+  ],
+  "libre": true,
+  "touche": []
+ },
+ {
+  "trajet": "Écran : fils Dupont de l'Uno R4 (A2, A3, 5 V, masse) à l'écran",
+  "forme": 2.6,
+  "libre": true,
+  "touche": []
+ },
+ {
+  "trajet": "Convoyeur : fiches Dupont du lecteur RFID",
+  "forme": [
+   8,
+   1,
+   2.54
+  ],
+  "libre": true,
+  "touche": []
+ },
+ {
+  "trajet": "Convoyeur : fils du lecteur RFID, par le trou du flasque côté robot, puis au collier",
+  "forme": 2.6,
+  "libre": true,
+  "touche": []
+ },
+ {
+  "trajet": "Convoyeur : fiches Dupont du capteur infrarouge",
+  "forme": [
+   3,
+   1,
+   2.54
+  ],
+  "libre": true,
+  "touche": []
+ },
+ {
+  "trajet": "Convoyeur : fils du capteur infrarouge, à travers les deux flasques",
+  "forme": 1.6,
+  "libre": true,
+  "touche": []
+ }
+]

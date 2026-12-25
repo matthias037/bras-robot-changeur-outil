@@ -1,0 +1,50 @@
+[
+ {
+  "servo": "Servo J1 (MG996R)",
+  "passe_fil": [],
+  "trajet": [],
+  "libre": true
+ },
+ {
+  "servo": "Servo J2 (MG996R)",
+  "passe_fil": [],
+  "trajet": [],
+  "libre": true
+ },
+ {
+  "servo": "Servo J3 (MG996R)",
+  "passe_fil": [],
+  "trajet": [],
+  "libre": true
+ },
+ {
+  "servo": "Servo J4 (MG996R)",
+  "passe_fil": [],
+  "trajet": [],
+  "libre": true
+ },
+ {
+  "servo": "Servo J5 (MG996R)",
+  "passe_fil": [],
+  "trajet": [],
+  "libre": true
+ },
+ {
+  "servo": "Servo de verrou (MG996R)",
+  "passe_fil": [],
+  "trajet": [],
+  "libre": true
+ },
+ {
+  "servo": "T1 Servo de pince (MG996R)",
+  "passe_fil": [],
+  "trajet": [],
+  "libre": true
+ },
+ {
+  "servo": "T2 Servo de pince (MG996R)",
+  "passe_fil": [],
+  "trajet": [],
+  "libre": true
+ }
+]

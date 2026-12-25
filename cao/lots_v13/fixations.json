@@ -1,0 +1,426 @@
+{
+ "visserie": {
+  "Collier de serrage 2,5 mm (modules d'alimentation, câbles)": 61,
+  "Rondelle M3 (DIN 125, Ø7) sous les vis d'oreilles de servo": 30,
+  "Rondelle M3 (DIN 125, Ø7) sous les vis du moteur 28BYJ-48": 2,
+  "Rondelle M3 (DIN 125, Ø7) sous les vis du palier tendeur": 4,
+  "Rondelle M3 large (DIN 9021, Ø9) sur le bord de l'écran tactile": 4,
+  "Rondelle M3 large (DIN 9021, Ø9) sur le bord de la carte Uno R4": 1,
+  "Rondelle M3 large (DIN 9021, Ø9) sur le bord du circuit AS5600": 12,
+  "Vis CHC M3 × 10": 18,
+  "Vis CHC M3 × 10 (afficheur LCD)": 4,
+  "Vis CHC M3 × 10 (capteur infrarouge, dans la lumière)": 1,
+  "Vis CHC M3 × 10 (moyeu de servo, vissée dans l'arbre cannelé)": 3,
+  "Vis CHC M3 × 12": 20,
+  "Vis CHC M3 × 16": 15,
+  "Vis CHC M3 × 18": 1,
+  "Vis CHC M3 × 20": 12,
+  "Vis CHC M3 × 20 inox A2 (axe d'articulation du maître)": 5,
+  "Vis CHC M3 × 20 noire (axe B du compensateur)": 1,
+  "Vis CHC M3 × 25 noire (broche basse du ressort)": 1,
+  "Vis CHC M3 × 25 noire (tension de la bande)": 2,
+  "Vis CHC M3 × 30 noire (axe A du compensateur)": 1,
+  "Vis CHC M3 × 5 (circuit AS5600 de la gâchette, taraudée)": 2,
+  "Vis CHC M3 × 5 inox A2 (axe de la gâchette, taraudée)": 1,
+  "Vis CHC M3 × 6 (moyeu de servo, vissée dans l'arbre cannelé)": 1,
+  "Vis CHC M3 × 6 (oreilles du moteur 28BYJ-48)": 2,
+  "Vis CHC M3 × 6 (écran tactile, taraudée)": 4,
+  "Vis CHC M3 × 8": 6,
+  "Vis CHC M3 × 8 (broche haute du ressort, taraudée dans la tige)": 1,
+  "Vis CHC M3 × 8 (carte Mega, taraudée dans l'entretoise)": 3,
+  "Vis CHC M3 × 8 (carte Uno R4, taraudée dans l'entretoise)": 3,
+  "Vis CHC M3 × 8 (carte à pastilles, taraudée dans le plot)": 12,
+  "Vis CHC M3 × 8 (maintien radial du 6812, serrée au contact)": 4,
+  "Vis CHC M3 × 8 (moyeu de servo, vissée dans l'arbre cannelé)": 2,
+  "Vis FHC M3 × 10": 8,
+  "Vis FHC M3 × 10 (rotor J5, vissée dans l'arbre cannelé)": 1,
+  "Vis FHC M3 × 12": 40,
+  "Vis FHC M3 × 14": 3,
+  "Vis FHC M3 × 16": 9,
+  "Vis FHC M3 × 20": 4,
+  "Vis autotaraudeuse M3 × 10 (oreilles de servo)": 30,
+  "Vis autotaraudeuse Ø2,2 × 6 (palonnier J4 sur le poignet)": 4,
+  "Vis de palonnier M3 (livrée avec le servo)": 1,
+  "Vis à bois Ø4 × 10 à tête fraisée (plateau MDF)": 10,
+  "Vis à bois Ø4 × 12 à tête fraisée (plateau MDF)": 24,
+  "Écrou M3 (DIN 934) du capteur infrarouge": 1,
+  "Écrou M3 (DIN 934), glissé dans sa fente": 48,
+  "Écrou frein M3 (Nylstop)": 3
+ },
+ "detail": {
+  "Collier de serrage 2,5 mm (modules d'alimentation, câbles)": {
+   "Plateau support": 22,
+   "Embase - fond": 2,
+   "Embase - platine d'alimentation": 6,
+   "Embase - guide central": 2,
+   "Tourelle - demi-coque côté bras": 5,
+   "Bras - demi-coque intérieure": 2,
+   "Avant-bras - demi-coque droite": 4,
+   "Potence râtelier 1": 2,
+   "Potence râtelier 2": 2,
+   "Potence râtelier 3": 2,
+   "Maître - embase": 1,
+   "Maître - tourelle": 1,
+   "Maître - bras": 1,
+   "Maître - avant-bras": 1,
+   "Maître - palier J5": 2,
+   "Support capteur IR": 1,
+   "Fond de pupitre": 4,
+   "Fond d'écran tactile": 1
+  },
+  "Rondelle M3 (DIN 125, Ø7) sous les vis d'oreilles de servo": {
+   "Embase - fond": 4,
+   "Tourelle - demi-coque côté courroie": 4,
+   "Bras - demi-coque intérieure": 4,
+   "Avant-bras - demi-coque gauche": 4,
+   "Poignet - corps": 2,
+   "Rotor J5 - boîtier du changeur": 4,
+   "T1 Corps de pince": 4,
+   "T2 Corps de pince": 4
+  },
+  "Rondelle M3 (DIN 125, Ø7) sous les vis du moteur 28BYJ-48": {
+   "Flasque convoyeur extérieur - moitié moteur": 2
+  },
+  "Rondelle M3 (DIN 125, Ø7) sous les vis du palier tendeur": {
+   "Palier tendeur extérieur": 2,
+   "Palier tendeur côté robot": 2
+  },
+  "Rondelle M3 large (DIN 9021, Ø9) sur le bord de l'écran tactile": {
+   "Boîtier d'écran tactile": 4
+  },
+  "Rondelle M3 large (DIN 9021, Ø9) sur le bord de la carte Uno R4": {
+   "Fond d'écran tactile": 1
+  },
+  "Rondelle M3 large (DIN 9021, Ø9) sur le bord du circuit AS5600": {
+   "Maître - support de capteur J1": 2,
+   "Maître - support de capteur J2": 2,
+   "Maître - support de capteur J3": 2,
+   "Maître - support de capteur J4": 2,
+   "Maître - support de capteur J5": 2,
+   "Maître - support de capteur de gâchette": 2
+  },
+  "Vis CHC M3 × 10": {
+   "Bras - arbre J2": 4,
+   "Palier tendeur extérieur": 2,
+   "Guide de centrage extérieur": 2,
+   "Équerre extérieur y10": 1,
+   "Équerre extérieur y180": 1,
+   "Palier tendeur côté robot": 2,
+   "Guide de centrage côté robot": 2,
+   "Équerre côté robot y10": 1,
+   "Équerre côté robot y180": 1,
+   "Support capteur IR": 2
+  },
+  "Vis CHC M3 × 10 (afficheur LCD)": {
+   "Boîtier de pupitre": 4
+  },
+  "Vis CHC M3 × 10 (capteur infrarouge, dans la lumière)": {
+   "Support capteur IR": 1
+  },
+  "Vis CHC M3 × 10 (moyeu de servo, vissée dans l'arbre cannelé)": {
+   "Poulie J2 20 dents": 1,
+   "Poulie J3 20 dents": 1,
+   "Pignon de verrou": 1
+  },
+  "Vis CHC M3 × 12": {
+   "Embase - guide central": 2,
+   "Avant-bras - demi-coque droite": 4,
+   "Maître - poignet": 2,
+   "Flasque convoyeur extérieur - moitié moteur": 4,
+   "Flasque convoyeur extérieur - moitié tendeur": 2,
+   "Flasque convoyeur côté robot - moitié moteur": 4,
+   "Flasque convoyeur côté robot - moitié tendeur": 2
+  },
+  "Vis CHC M3 × 16": {
+   "Tourelle - demi-coque côté courroie": 4,
+   "Carter de courroie J2": 1,
+   "Bras - demi-coque extérieure": 6,
+   "Avant-bras - demi-coque gauche": 4
+  },
+  "Vis CHC M3 × 18": {
+   "Carter de courroie J2": 1
+  },
+  "Vis CHC M3 × 20": {
+   "Carter de courroie J3": 2,
+   "Maître - support de capteur J1": 2,
+   "Maître - support de capteur J2": 2,
+   "Maître - support de capteur J3": 2,
+   "Maître - support de capteur J4": 2,
+   "Maître - support de capteur J5": 2
+  },
+  "Vis CHC M3 × 20 inox A2 (axe d'articulation du maître)": {
+   "Maître - embase": 1,
+   "Maître - bras": 2,
+   "Maître - poignet": 1,
+   "Maître - poignée": 1
+  },
+  "Vis CHC M3 × 20 noire (axe B du compensateur)": {
+   "Compensateur d'épaule": 1
+  },
+  "Vis CHC M3 × 25 noire (broche basse du ressort)": {
+   "Compensateur d'épaule": 1
+  },
+  "Vis CHC M3 × 25 noire (tension de la bande)": {
+   "Flasque convoyeur extérieur - moitié tendeur": 1,
+   "Flasque convoyeur côté robot - moitié tendeur": 1
+  },
+  "Vis CHC M3 × 30 noire (axe A du compensateur)": {
+   "Compensateur d'épaule": 1
+  },
+  "Vis CHC M3 × 5 (circuit AS5600 de la gâchette, taraudée)": {
+   "Maître - support de capteur de gâchette": 2
+  },
+  "Vis CHC M3 × 5 inox A2 (axe de la gâchette, taraudée)": {
+   "Maître - poignée": 1
+  },
+  "Vis CHC M3 × 6 (moyeu de servo, vissée dans l'arbre cannelé)": {
+   "Pignon J1 (40 dents)": 1
+  },
+  "Vis CHC M3 × 6 (oreilles du moteur 28BYJ-48)": {
+   "Flasque convoyeur extérieur - moitié moteur": 2
+  },
+  "Vis CHC M3 × 6 (écran tactile, taraudée)": {
+   "Boîtier d'écran tactile": 4
+  },
+  "Vis CHC M3 × 8": {
+   "Embase - platine d'alimentation": 4,
+   "Maître - support de capteur de gâchette": 2
+  },
+  "Vis CHC M3 × 8 (broche haute du ressort, taraudée dans la tige)": {
+   "Compensateur d'épaule": 1
+  },
+  "Vis CHC M3 × 8 (carte Mega, taraudée dans l'entretoise)": {
+   "Arduino Mega 2560": 3
+  },
+  "Vis CHC M3 × 8 (carte Uno R4, taraudée dans l'entretoise)": {
+   "Fond d'écran tactile": 3
+  },
+  "Vis CHC M3 × 8 (carte à pastilles, taraudée dans le plot)": {
+   "Tourelle - demi-coque côté bras": 4,
+   "Avant-bras - demi-coque droite": 4,
+   "Fond de pupitre": 4
+  },
+  "Vis CHC M3 × 8 (maintien radial du 6812, serrée au contact)": {
+   "Embase - capot": 4
+  },
+  "Vis CHC M3 × 8 (moyeu de servo, vissée dans l'arbre cannelé)": {
+   "T1 Pignon de pince": 1,
+   "T2 Pignon de pince": 1
+  },
+  "Vis FHC M3 × 10": {
+   "Tourelle - bague d'arrêt du roulement J1": 2,
+   "Sole de glissement": 6
+  },
+  "Vis FHC M3 × 10 (rotor J5, vissée dans l'arbre cannelé)": {
+   "Rotor J5 - boîtier du changeur": 1
+  },
+  "Vis FHC M3 × 12": {
+   "Embase - fond": 4,
+   "Tourelle - arbre creux": 4,
+   "Tourelle - bague d'arrêt du roulement J1": 1,
+   "Bras - poulie J2 60 dents": 4,
+   "Capot d'axe J2": 3,
+   "Avant-bras - poulie J3 60 dents": 4,
+   "Poignet - trappe": 4,
+   "Poignet - capot de passage J4": 2,
+   "Fourche râtelier 1": 2,
+   "Fourche râtelier 2": 2,
+   "Fourche râtelier 3": 2,
+   "Fond de pupitre": 4,
+   "Fond d'écran tactile": 4
+  },
+  "Vis FHC M3 × 14": {
+   "Rotor J5 - flasque avant du changeur": 3
+  },
+  "Vis FHC M3 × 16": {
+   "T1 Plaque outil": 3,
+   "T2 Plaque outil": 3,
+   "T3 Plaque outil": 3
+  },
+  "Vis FHC M3 × 20": {
+   "Poignet - nez": 4
+  },
+  "Vis autotaraudeuse M3 × 10 (oreilles de servo)": {
+   "Embase - fond": 4,
+   "Tourelle - demi-coque côté courroie": 4,
+   "Bras - demi-coque intérieure": 4,
+   "Avant-bras - demi-coque gauche": 4,
+   "Poignet - corps": 2,
+   "Rotor J5 - boîtier du changeur": 4,
+   "T1 Corps de pince": 4,
+   "T2 Corps de pince": 4
+  },
+  "Vis autotaraudeuse Ø2,2 × 6 (palonnier J4 sur le poignet)": {
+   "Poignet - corps": 4
+  },
+  "Vis de palonnier M3 (livrée avec le servo)": {
+   "Poignet - corps": 1
+  },
+  "Vis à bois Ø4 × 10 à tête fraisée (plateau MDF)": {
+   "Bac jaune": 2,
+   "Bac rouge": 2,
+   "Bac bleu": 2,
+   "Fond de pupitre": 2,
+   "Fond d'écran tactile": 2
+  },
+  "Vis à bois Ø4 × 12 à tête fraisée (plateau MDF)": {
+   "Embase - fond": 4,
+   "Potence râtelier 1": 3,
+   "Potence râtelier 2": 3,
+   "Potence râtelier 3": 3,
+   "Maître - embase": 3,
+   "Équerre extérieur y10": 1,
+   "Équerre extérieur y180": 1,
+   "Équerre côté robot y10": 1,
+   "Équerre côté robot y180": 1,
+   "Coin de calage de l'alimentation 1": 1,
+   "Coin de calage de l'alimentation 2": 1,
+   "Coin de calage de l'alimentation 3": 1,
+   "Coin de calage de l'alimentation 4": 1
+  },
+  "Écrou M3 (DIN 934) du capteur infrarouge": {
+   "Support capteur IR": 1
+  },
+  "Écrou M3 (DIN 934), glissé dans sa fente": {
+   "Embase - capot": 4,
+   "Tourelle - arbre creux": 1,
+   "Tourelle - demi-coque côté courroie": 3,
+   "Tourelle - demi-coque côté bras": 6,
+   "Bras - demi-coque intérieure": 10,
+   "Avant-bras - arbre J3": 4,
+   "Avant-bras - demi-coque droite": 3,
+   "Poignet - corps": 8,
+   "Potence râtelier 1": 2,
+   "Potence râtelier 2": 2,
+   "T3 Poussoir": 3,
+   "Potence râtelier 3": 2
+  },
+  "Écrou frein M3 (Nylstop)": {
+   "Compensateur d'épaule": 3
+  }
+ },
+ "alertes": [
+  "T3 Plaque outil : aucune longueur de vis normalisée entre 16.9 et 17.4 mm",
+  "T3 Plaque outil : aucune longueur de vis normalisée entre 16.9 et 17.4 mm",
+  "T3 Plaque outil : aucune longueur de vis normalisée entre 16.9 et 17.4 mm"
+ ],
+ "vissages_sans_passage": [
+  "Embase - capot en (-63.0, -36.8, 7.5) (taraudé)",
+  "Embase - capot en (-63.0, 45.7, 7.5) (taraudé)",
+  "Embase - capot en (-63.0, 15.2, 40.6) (taraudé)",
+  "Tourelle - demi-coque côté bras en (19.7, 30.0, 100.8) (taraudé)",
+  "Tourelle - demi-coque côté bras en (42.5, 30.0, 100.8) (taraudé)",
+  "Tourelle - demi-coque côté bras en (19.7, 30.0, 144.0) (taraudé)",
+  "Tourelle - demi-coque côté bras en (42.5, 30.0, 144.0) (taraudé)",
+  "Avant-bras - demi-coque droite en (48.8, 13.5, 348.6) (taraudé)",
+  "Avant-bras - demi-coque droite en (48.8, 13.5, 371.4) (taraudé)",
+  "Avant-bras - demi-coque droite en (92.0, 13.5, 348.6) (taraudé)",
+  "Avant-bras - demi-coque droite en (92.0, 13.5, 371.4) (taraudé)",
+  "Boîtier de pupitre en (165.0, -419.3, 43.4) (taraudé)",
+  "Boîtier de pupitre en (165.0, -395.4, 50.6) (taraudé)",
+  "Boîtier de pupitre en (245.0, -419.3, 43.4) (taraudé)",
+  "Boîtier de pupitre en (245.0, -395.4, 50.6) (taraudé)",
+  "Fond de pupitre en (251.8, -430.2, 8.0) (taraudé)",
+  "Fond de pupitre en (274.7, -430.2, 8.0) (taraudé)",
+  "Fond de pupitre en (251.8, -387.0, 8.0) (taraudé)",
+  "Fond de pupitre en (274.7, -387.0, 8.0) (taraudé)",
+  "Boîtier d'écran tactile en (-437.0, -385.5, 72.5) (taraudé)",
+  "Boîtier d'écran tactile en (-437.0, -455.2, 41.6) (taraudé)",
+  "Boîtier d'écran tactile en (-369.0, -385.5, 72.5) (taraudé)",
+  "Boîtier d'écran tactile en (-369.0, -455.2, 41.6) (taraudé)",
+  "Fond d'écran tactile en (-375.5, -446.4, 8.0) (taraudé)",
+  "Fond d'écran tactile en (-375.5, -418.4, 8.0) (taraudé)",
+  "Fond d'écran tactile en (-434.5, -456.4, 8.9) (taraudé)"
+ ],
+ "serrage": {
+  "Vis FHC M3 × 12": {
+   "écrou": 19,
+   "taraudé": 21
+  },
+  "Vis CHC M3 × 8": {
+   "taraudé": 6
+  },
+  "Vis CHC M3 × 12": {
+   "taraudé": 16,
+   "écrou": 4
+  },
+  "Vis FHC M3 × 10": {
+   "taraudé": 8
+  },
+  "Vis CHC M3 × 16": {
+   "écrou": 13,
+   "taraudé": 2
+  },
+  "Vis CHC M3 × 18": {
+   "écrou": 1
+  },
+  "Vis CHC M3 × 10": {
+   "écrou": 4,
+   "taraudé": 14
+  },
+  "Vis CHC M3 × 20": {
+   "taraudé": 12
+  },
+  "Vis FHC M3 × 20": {
+   "écrou": 4
+  },
+  "Vis FHC M3 × 14": {
+   "taraudé": 3
+  },
+  "Vis FHC M3 × 16": {
+   "taraudé": 6,
+   "écrou": 3
+  },
+  "Vis CHC M3 × 20 inox A2 (axe d'articulation du maître)": {
+   "taraudé": 5
+  }
+ },
+ "moyeux": [
+  {
+   "piece": "Pignon J1 (40 dents)",
+   "matiere": 6.0,
+   "vis": 6,
+   "lamage": 3.0,
+   "en_prise": 3.0
+  },
+  {
+   "piece": "Poulie J2 20 dents",
+   "matiere": 9.25,
+   "vis": 10,
+   "lamage": 2.25,
+   "en_prise": 3.0
+  },
+  {
+   "piece": "Poulie J3 20 dents",
+   "matiere": 7.5,
+   "vis": 10,
+   "lamage": 0.5,
+   "en_prise": 3.0
+  },
+  {
+   "piece": "Pignon de verrou",
+   "matiere": 7.2,
+   "vis": 10,
+   "lamage": 0.2,
+   "en_prise": 3.0
+  },
+  {
+   "piece": "T1 Pignon de pince",
+   "matiere": 6.7,
+   "vis": 8,
+   "lamage": 3.0,
+   "en_prise": 4.3
+  },
+  {
+   "piece": "T2 Pignon de pince",
+   "matiere": 6.7,
+   "vis": 8,
+   "lamage": 3.0,
+   "en_prise": 4.3
+  }
+ ],
+ "points": {
+  "écrou": 48,
+  "taraudé": 119
+ }
+}
